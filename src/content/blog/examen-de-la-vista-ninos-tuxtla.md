@@ -33,7 +33,7 @@ Ninguna señal confirma por sí sola un problema visual; solo la revisión prese
 
 ## ¿Qué es el ojo flojo y por qué importa revisar a tiempo?
 
-El **ojo flojo (ambliopía)** ocurre cuando un ojo no desarrolla bien la visión durante la infancia. A veces el niño no lo nota porque el otro ojo "compensa". Es una de las razones por las que no conviene esperar a que haya quejas: cuando se detecta temprano, el optometrista puede orientar mejor el siguiente paso, y si hace falta valoración médica te derivamos con un oftalmólogo.
+El **ojo flojo (ambliopía)** ocurre cuando un ojo no desarrolla bien la visión durante la infancia. A veces el niño no lo nota porque el otro ojo "compensa". Es una de las razones por las que no conviene esperar a que haya quejas: cuando se detecta temprano, el optometrista puede orientar mejor el siguiente paso, y si hace falta valoración médica te derivamos con un oftalmólogo. Una causa frecuente de ojo flojo es el ojo desviado; en nuestra guía de [estrabismo en niños en Tuxtla](/blog/estrabismo-en-ninos-tuxtla/) explicamos cuándo es normal en bebés y cuándo conviene revisarlo.
 
 ## ¿Cómo es el examen visual infantil en Ópticas Jarmar Tuxtla?
 
