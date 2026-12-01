@@ -1,0 +1,389 @@
+---
+// Examen de la vista en Tijuana — página orgánica (keyword "examen de la vista Tijuana").
+// Distinta de /tijuana/examen (landing de Google Ads, noindex) y complementaria de
+// /tijuana/estudio-de-la-vista: aquí el enfoque es la experiencia del paciente (señales, consulta
+// paso a paso, qué llevar, ubicación y atención en inglés). Las FAQ visibles y su FAQPage JSON-LD
+// salen del mismo arreglo `faqs`.
+import CtaCita from "../../components/CtaCita.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import GuiasCiudad from "../../components/GuiasCiudad.astro";
+
+const url = "https://www.jarmar.com/tijuana/examen-de-la-vista/";
+const whatsapp =
+  "https://wa.me/526645791970?text=" +
+  encodeURIComponent("Hola, quiero agendar un examen de la vista en Ópticas Jarmar Tijuana.");
+
+const faqs = [
+  {
+    q: "¿Cuál es la diferencia entre examen y estudio de la vista?",
+    a: "Ninguna: son dos nombres para la misma consulta, en la que medimos tu graduación y revisamos la salud de tus ojos. Aquí te contamos cómo es la visita; la lista completa de pruebas está en la página de estudio de la vista en Tijuana.",
+  },
+  {
+    q: "¿Cuánto tiempo debo apartar para el examen?",
+    a: "La consulta dura entre 30 y 45 minutos, según las pruebas que necesites. Si el optometrista considera necesario dilatar la pupila puede tardar un poco más, y conviene que alguien más maneje de regreso.",
+  },
+  {
+    q: "¿Atienden en inglés?",
+    a: "Sí. Muchos de nuestros pacientes vienen de San Diego y Chula Vista, y podemos hacer el examen y explicarte los resultados en inglés. Avísanos al agendar.",
+  },
+  {
+    q: "¿Me sirve mi receta para hacer mis lentes después?",
+    a: "Sí. Al terminar te entregamos tu graduación. Puedes hacer tus lentes con nosotros o llevártela; si usas lentes de contacto, la adaptación requiere una valoración adicional.",
+  },
+  {
+    q: "¿Aceptan seguros?",
+    a: "Aceptamos el beneficio de visión de cualquier aseguradora. Trae tu póliza o la carta de tu seguro y te ayudamos a aplicarla en tu examen y en tus lentes; la cobertura depende de cada póliza.",
+  },
+];
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: "Examen de la vista en Tijuana",
+    serviceType: "Examen de la vista",
+    description:
+      "Examen de la vista con optometrista en Zona Río, Tijuana: graduación y revisión de la salud de tus ojos, con atención en español e inglés.",
+    provider: { "@id": "https://www.jarmar.com/#organization" },
+    areaServed: { "@type": "City", name: "Tijuana" },
+    url,
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  },
+];
+---
+
+<BaseLayout
+  title="Examen de la Vista en Tijuana | Ópticas Jarmar Zona Río"
+  description="Examen de la vista en Tijuana con optometrista, en Zona Río y cerca de la garita. Qué pasa en tu consulta, qué llevar y atención en inglés. Agenda por WhatsApp."
+>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+
+  <style>
+    .hero {
+      background: linear-gradient(135deg, var(--bg) 0%, var(--surface) 100%);
+      color: #fff;
+      padding: 100px 20px 80px;
+      text-align: center;
+    }
+    .hero-tag {
+      display: inline-block;
+      background: rgba(58,143,224,0.2);
+      border: 1px solid var(--accent);
+      color: #fff;
+      border-radius: 100px;
+      padding: 6px 18px;
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+    .hero h1 span { color: var(--accent); }
+    .hero p {
+      font-size: 1.15rem;
+      opacity: 0.85;
+      max-width: 620px;
+      margin: 0 auto 36px;
+      line-height: 1.7;
+    }
+    .btn-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: #fff;
+      padding: 14px 32px;
+      border-radius: 100px;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .btn-cta:hover { opacity: 0.9; transform: translateY(-2px); }
+
+    .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+    .section { padding: 72px 20px; }
+    .section:nth-child(even) { background: #f7f9fc; }
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 3vw, 2.2rem);
+      font-weight: 700;
+      color: var(--bg);
+      margin-bottom: 16px;
+    }
+    .section-title span { color: var(--accent); }
+    .section-sub {
+      color: #4a5568;
+      line-height: 1.7;
+      font-size: 1.05rem;
+      margin-bottom: 36px;
+    }
+    .section-sub a, .nota a { color: var(--accent); font-weight: 600; }
+
+    .checklist {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .checklist li {
+      background: #fff;
+      border: 1.5px solid rgba(58,143,224,0.25);
+      border-radius: 14px;
+      padding: 18px 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 1rem;
+      color: #2d3748;
+      line-height: 1.5;
+    }
+    .checklist li::before {
+      content: "✓";
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* PASO A PASO */
+    .pasos { list-style: none; padding: 0; counter-reset: paso; display: flex; flex-direction: column; gap: 18px; }
+    .pasos li {
+      counter-increment: paso;
+      position: relative;
+      background: #fff;
+      border: 1.5px solid rgba(58,143,224,0.2);
+      border-radius: 16px;
+      padding: 22px 24px 22px 76px;
+    }
+    .pasos li::before {
+      content: counter(paso);
+      position: absolute;
+      left: 22px;
+      top: 22px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--surface);
+      color: #fff;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .pasos h3 { font-family: var(--font-display); font-size: 1.1rem; color: var(--bg); margin-bottom: 6px; }
+    .pasos p { color: #4a5568; line-height: 1.65; }
+    .nota { margin-top: 24px; color: #4a5568; line-height: 1.7; font-size: 0.98rem; }
+
+    /* SUCURSALES */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      color: #fff;
+      border-radius: 18px;
+      padding: 28px 24px;
+    }
+    .card h3 { font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; margin-bottom: 8px; }
+    .card p { font-size: 0.95rem; opacity: 0.85; line-height: 1.6; margin-bottom: 14px; }
+    .card a { color: #fff; font-weight: 600; font-size: 0.95rem; }
+
+    /* FAQ */
+    .faq { display: flex; flex-direction: column; gap: 20px; }
+    .faq-item {
+      background: #fff;
+      border: 1.5px solid rgba(58,143,224,0.2);
+      border-radius: 16px;
+      padding: 24px 28px;
+    }
+    .faq-item h3 {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--bg);
+      margin-bottom: 10px;
+    }
+    .faq-item p { color: #4a5568; line-height: 1.7; font-size: 1rem; }
+
+    .cta-section {
+      background: linear-gradient(135deg, var(--bg) 0%, var(--surface) 100%);
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .cta-section h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .cta-section p { font-size: 1.1rem; opacity: 0.85; margin: 0 auto 36px; max-width: 560px; }
+
+    .back-link {
+      display: block;
+      text-align: center;
+      padding: 28px;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    .back-link:hover { text-decoration: underline; }
+
+    @media (max-width: 520px) {
+      .pasos li { padding: 70px 20px 20px; }
+      .pasos li::before { left: 20px; top: 20px; }
+    }
+  </style>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <span class="hero-tag">Zona Río · Tijuana</span>
+      <h1>Examen de la Vista<br>en <span>Tijuana</span></h1>
+      <p>Revisamos tu graduación y la salud de tus ojos en Zona Río, a pocos minutos de la garita. Te explicamos todo con calma, en español o en inglés.</p>
+      <a href={whatsapp} target="_blank" rel="noopener" class="btn-cta">Agendar mi examen →</a>
+    </div>
+  </section>
+
+  <!-- SEÑALES -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Señales de que es buen momento para <span>revisarte</span></h2>
+      <p class="section-sub">No hace falta esperar a ver mal para hacerte un examen de la vista. Estas situaciones no son un diagnóstico, pero sí una buena razón para agendar:</p>
+      <ul class="checklist">
+        <li>Llevas más de un año sin revisión</li>
+        <li>Pasas muchas horas frente a la computadora o el celular</li>
+        <li>Ves borroso al manejar de noche o en la fila de la garita</li>
+        <li>Te lloran o se te cansan los ojos al final del día</li>
+        <li>Tu receta de lentes ya venció o la perdiste</li>
+        <li>Tienes diabetes, presión alta o antecedentes familiares de glaucoma</li>
+      </ul>
+      <p class="nota">¿Vienes con niños? Tenemos un protocolo adaptado a su edad: conoce el <a href="/tijuana/examen-ninos">examen de la vista para niños en Tijuana</a>.</p>
+
+      <CtaCita ciudad="tijuana" servicio="examen de la vista" />
+    </div>
+  </section>
+
+  <!-- PASO A PASO -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Qué pasa durante <span>tu consulta</span></h2>
+      <p class="section-sub">Calcula entre 30 y 45 minutos. Si cruzas desde San Diego, avísanos al agendar y organizamos tu horario.</p>
+      <ol class="pasos">
+        <li>
+          <h3>Te escuchamos primero</h3>
+          <p>Nos cuentas qué notas al ver, a qué te dedicas, si usas lentes o lentes de contacto y si tienes alguna condición de salud o tomas medicamentos.</p>
+        </li>
+        <li>
+          <h3>Medimos tu visión actual</h3>
+          <p>Lees letras de lejos y de cerca, con y sin tus lentes, para saber exactamente cómo estás viendo hoy.</p>
+        </li>
+        <li>
+          <h3>Afinamos tu graduación</h3>
+          <p>Probamos distintas combinaciones de lentes hasta encontrar la que te da la visión más nítida y cómoda.</p>
+        </li>
+        <li>
+          <h3>Revisamos la salud de tus ojos</h3>
+          <p>Observamos tus ojos con equipo especializado y, si tu caso lo requiere, medimos la presión ocular u otras pruebas complementarias.</p>
+        </li>
+        <li>
+          <h3>Sales con respuestas claras</h3>
+          <p>Te entregamos tu graduación y te explicamos qué encontramos. Si necesitas lentes, te orientamos sin presión; si algo requiere a un oftalmólogo, te canalizamos.</p>
+        </li>
+      </ol>
+      <p class="nota">Si quieres el detalle técnico de cada prueba, revisa nuestra página de <a href="/tijuana/estudio-de-la-vista">estudio de la vista en Tijuana</a>.</p>
+
+      <CtaCita ciudad="tijuana" servicio="examen de la vista" />
+    </div>
+  </section>
+
+  <!-- PREPARARTE -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Antes de <span>venir</span></h2>
+      <p class="section-sub">Con esto a la mano tu examen es más completo y aprovechas mejor la visita:</p>
+      <ul class="checklist">
+        <li>Tus lentes actuales y, si usas, tus lentes de contacto</li>
+        <li>Tu receta anterior, aunque sea de otra óptica o de EE.UU.</li>
+        <li>La lista de medicamentos que tomas</li>
+        <li>Tu póliza o carta de seguro, si tienes beneficio de visión</li>
+        <li>Alguien que maneje, por si se necesita dilatar la pupila</li>
+        <li>Tiempo extra si vas a cruzar la frontera de regreso</li>
+      </ul>
+
+      <CtaCita ciudad="tijuana" servicio="examen de la vista" />
+    </div>
+  </section>
+
+  <!-- SUCURSAL -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Dónde estamos <span>en Tijuana</span></h2>
+      <p class="section-sub">Nuestra sucursal está en Zona Urbana Río, una zona céntrica y de fácil acceso desde la garita de San Ysidro.</p>
+      <div class="cards">
+        <div class="card">
+          <h3>Ópticas Jarmar Zona Río</h3>
+          <p>David Alfaro Siqueiros #2795, local 101, Zona Urbana Río, Tijuana, B.C.</p>
+          <a href="https://maps.app.goo.gl/nyrjM9WuBSQv3qb97" target="_blank" rel="noopener">Cómo llegar →</a>
+        </div>
+        <div class="card">
+          <h3>English-speaking care</h3>
+          <p>Coming from San Diego or Chula Vista? We can do your eye exam in English.</p>
+          <a href="/en/tijuana/eye-exam" hreflang="en">Eye exam in Tijuana →</a>
+        </div>
+      </div>
+
+      <CtaCita ciudad="tijuana" servicio="examen de la vista" />
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Preguntas <span>frecuentes</span></h2>
+      <div class="faq">
+        {faqs.map((f) => (
+          <div class="faq-item">
+            <h3>{f.q}</h3>
+            <p>{f.a}</p>
+          </div>
+        ))}
+      </div>
+
+      <CtaCita ciudad="tijuana" servicio="examen de la vista" />
+    </div>
+  </section>
+
+  <GuiasCiudad ciudad="tijuana" servicio="estudio-de-la-vista" />
+
+  <!-- CTA FINAL -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Agenda tu examen de la vista en Tijuana</h2>
+      <p>Escríbenos por WhatsApp y te damos un horario en nuestra sucursal de Zona Río.</p>
+      <a href={whatsapp} target="_blank" rel="noopener" class="btn-cta">Agendar por WhatsApp</a>
+    </div>
+  </section>
+
+  <a href="/tijuana/" class="back-link">← Volver a Tijuana</a>
+</BaseLayout>
