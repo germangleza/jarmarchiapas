@@ -64,7 +64,7 @@ Aquí es donde muchas personas se sienten perdidas. Hay varias opciones, y la me
 
 ### Lentes de lectura (monofocales para cerca)
 
-Son [lentes graduados](/tijuana/lentes-graduados) con una sola zona de corrección enfocada en la visión cercana. Son la solución más sencilla y económica para quien no tiene otra condición visual previa (ni miopía ni hipermetropía significativas).
+Son [lentes graduados](/tijuana/lentes-graduados) con una sola zona de corrección enfocada en la visión cercana. Son la solución más sencilla y económica para quien no tiene otra condición visual previa (ni miopía ni [hipermetropía](/blog/hipermetropia-que-es-sintomas-lentes/) significativas).
 
 **Ventaja:** sencillos y de adaptación inmediata.  
 **Limitación:** no sirven para ver de lejos — tienes que quitártelos para conducir o ver la televisión.

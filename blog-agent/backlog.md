@@ -37,7 +37,7 @@ Tijuana. Si un tema nuevo ya existe para la otra ciudad, no se agrega aquí.
 
 ## General / nacional (enlaza a ambas ciudades)
 
-- [ ] Hipermetropía: qué es, síntomas en niños y adultos, y opciones de lentes
+- [x] Hipermetropía: qué es, síntomas en niños y adultos, y opciones de lentes
 - [ ] Lentes de contacto multifocales: alternativa a los progresivos para la presbicia
 - [ ] Lentes esclerales para queratocono avanzado: qué esperar de la adaptación (sin canibalizar la guía existente)
 - [ ] Ambliopía (ojo flojo): por qué la detección temprana importa
