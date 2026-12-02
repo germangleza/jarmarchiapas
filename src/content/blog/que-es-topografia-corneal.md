@@ -87,7 +87,7 @@ En el queratocono y la adaptación de esclerales, la topografía es el estudio c
 
 ## ¿La topografía forma parte del examen de la vista regular?
 
-No siempre. Un [examen de la vista](/tijuana/estudio-de-la-vista) convencional incluye refracción, agudeza visual y evaluación de la salud ocular, pero no necesariamente topografía corneal.
+No siempre. Un [examen de la vista](/examen-de-la-vista) convencional incluye refracción, agudeza visual y evaluación de la salud ocular, pero no necesariamente topografía corneal.
 
 La topografía se indica cuando:
 - Hay sospecha de queratocono u otra ectasia

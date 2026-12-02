@@ -66,7 +66,7 @@ No son para todos ni prometen el mismo resultado en cada persona: primero se eva
 
 ## ¿Cuándo ir con un optometrista en Tuxtla?
 
-Acude si la molestia es recurrente, si tus lentes de contacto ya no se toleran, si tu visión fluctúa o si las gotas de farmacia no te alivian. En un [examen de la vista en Tuxtla](/tuxtla/estudio-de-la-vista/) revisamos tu graduación, tus hábitos visuales y el estado de la superficie del ojo. El examen completo dura entre 30 y 45 minutos.
+Acude si la molestia es recurrente, si tus lentes de contacto ya no se toleran, si tu visión fluctúa o si las gotas de farmacia no te alivian. En un [examen de la vista en Tuxtla](/tuxtla/examen-de-la-vista) revisamos tu graduación, tus hábitos visuales y el estado de la superficie del ojo. El examen completo dura entre 30 y 45 minutos.
 
 ## Tu revisión en Ópticas Jarmar Tuxtla
 

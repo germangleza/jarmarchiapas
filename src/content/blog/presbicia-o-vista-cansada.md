@@ -106,7 +106,7 @@ La mayoría de los ópticos hoy recomiendan **lentes progresivos** como primera 
 
 Los bifocales siguen siendo una alternativa válida para pacientes que no logran adaptarse a los progresivos, o para quienes su actividad principal requiere alternar solo entre dos distancias muy definidas.
 
-La clave está en una evaluación individualizada: un [examen de la vista en Tuxtla](/tuxtla/estudio-de-la-vista) o [en Tijuana](/tijuana/estudio-de-la-vista). No hay una respuesta universal; hay una respuesta correcta para cada persona.
+La clave está en una evaluación individualizada: un [examen de la vista en Tuxtla](/tuxtla/examen-de-la-vista) o [en Tijuana](/tijuana/examen-de-la-vista). No hay una respuesta universal; hay una respuesta correcta para cada persona.
 
 ---
 
@@ -127,7 +127,7 @@ Con las medidas correctas, la montura adecuada y la graduación precisa, la gran
 
 Si notas cualquiera de los síntomas descritos — alejas los textos para leer, tienes dolores de cabeza frecuentes al final del día, o sientes que tus lentes actuales ya no te funcionan bien de cerca — es momento de una evaluación.
 
-La presbicia es progresiva: ignorarla no la detiene, solo hace que el esfuerzo visual diario sea mayor del necesario. Y como puede coexistir con miopía, hipermetropía, astigmatismo o cambios en la salud ocular, un [examen completo](/tijuana/estudio-de-la-vista) es siempre más informativo que autocorregirse con lentes de lectura comprados sin prescripción.
+La presbicia es progresiva: ignorarla no la detiene, solo hace que el esfuerzo visual diario sea mayor del necesario. Y como puede coexistir con miopía, hipermetropía, astigmatismo o cambios en la salud ocular, un [examen de la vista completo](/examen-de-la-vista) es siempre más informativo que autocorregirse con lentes de lectura comprados sin prescripción.
 
 ---
 

@@ -39,8 +39,8 @@ No importa con quién tengas tu seguro: si tu plan incluye servicio de visión, 
 
 En cualquiera de nuestras sucursales:
 
-- **Tuxtla Gutiérrez, Chiapas** — Plaza Cedros (Col. Arboledas) y Plaza Crystal: [Ópticas Jarmar Chiapas](/tuxtla/) · [examen de la vista](/tuxtla/estudio-de-la-vista) · [lentes graduados](/tuxtla/lentes-graduados)
-- **Tijuana, Baja California** — Zona Urbana Río: [Ópticas Jarmar Tijuana](/tijuana/) · [examen de la vista](/tijuana/estudio-de-la-vista) · [lentes graduados](/tijuana/lentes-graduados)
+- **Tuxtla Gutiérrez, Chiapas** — Plaza Cedros (Col. Arboledas) y Plaza Crystal: [Ópticas Jarmar Chiapas](/tuxtla/) · [examen de la vista](/examen-de-la-vista) · [lentes graduados](/tuxtla/lentes-graduados)
+- **Tijuana, Baja California** — Zona Urbana Río: [Ópticas Jarmar Tijuana](/tijuana/) · [examen de la vista](/examen-de-la-vista) · [lentes graduados](/tijuana/lentes-graduados)
 
 Y aplica para nuestros servicios: [estudio de la vista](/estudio-de-la-vista/), [lentes graduados](/lentes-graduados/), [lentes de contacto](/lentes-de-contacto/) y más, según lo que tu póliza incluya.
 

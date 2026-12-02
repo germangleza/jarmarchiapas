@@ -61,7 +61,7 @@ Como regla general, una revisión **cada año** es la recomendación para la may
 
 La forma más rápida es por WhatsApp — te confirmamos horario en el momento:
 
-[Agendar mi examen de la vista por WhatsApp](https://wa.me/526645791970?text=Hola%2C+quiero+agendar+un+examen+de+la+vista+en+%C3%93pticas+Jarmar+Zona+R%C3%ADo.) · [Conoce el servicio completo](/tijuana/estudio-de-la-vista)
+[Agendar mi examen de la vista por WhatsApp](https://wa.me/526645791970?text=Hola%2C+quiero+agendar+un+examen+de+la+vista+en+%C3%93pticas+Jarmar+Zona+R%C3%ADo.) · [Cómo es tu examen de la vista en Tijuana](/tijuana/examen-de-la-vista)
 
 ---
 

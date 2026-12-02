@@ -1,0 +1,389 @@
+---
+// Examen de la vista — página genérica nacional (keyword "examen de la vista").
+// Nivel 1 de la arquitectura (genérica → /tuxtla/examen-de-la-vista y /tijuana/examen-de-la-vista).
+// Complementa /estudio-de-la-vista sin repetirla: aquí el enfoque es cada cuánto revisarse, en qué
+// se distingue un examen completo de una medición rápida, cómo es la consulta y en qué ciudad
+// agendar. Las FAQ visibles y su FAQPage JSON-LD salen del mismo arreglo `faqs`.
+import CtaCita from "../components/CtaCita.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import GuiasCiudad from "../components/GuiasCiudad.astro";
+
+const url = "https://www.jarmar.com/examen-de-la-vista/";
+
+const faqs = [
+  {
+    q: "¿Qué es un examen de la vista?",
+    a: "Es una consulta con optometrista en la que se mide tu graduación y se revisa la salud de tus ojos. Sirve para saber si necesitas lentes, si tu graduación cambió y si hay señales que conviene vigilar o valorar con un oftalmólogo.",
+  },
+  {
+    q: "¿Examen de la vista y estudio de la vista son lo mismo?",
+    a: "Sí, son dos nombres para la misma consulta. En Ópticas Jarmar usamos los dos; en la página de estudio de la vista encuentras la lista de pruebas y en esta, cómo es la consulta y dónde agendarla.",
+  },
+  {
+    q: "¿Cada cuánto debo hacerme un examen de la vista?",
+    a: "Como referencia general, una vez al año. Si tienes diabetes, presión alta, antecedentes familiares de glaucoma o notas cambios en tu visión, el optometrista puede recomendarte revisiones más frecuentes según tu caso.",
+  },
+  {
+    q: "¿Cuánto dura el examen de la vista?",
+    a: "Entre 30 y 45 minutos, según las pruebas que necesites. Al terminar puedes regresar a tus actividades normales.",
+  },
+  {
+    q: "¿Dónde puedo hacerme el examen de la vista con Ópticas Jarmar?",
+    a: "En Tuxtla Gutiérrez, Chiapas, en nuestras sucursales de Plaza Crystal y Plaza Cedros, y en Tijuana, Baja California, en Zona Urbana Río, donde también atendemos en inglés.",
+  },
+];
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: "Examen de la vista",
+    serviceType: "Examen de la vista",
+    description:
+      "Examen de la vista con optometrista: graduación y revisión de la salud de tus ojos, con resultados explicados sin tecnicismos. Disponible en Tuxtla Gutiérrez, Chiapas y Tijuana, Baja California.",
+    provider: { "@id": "https://www.jarmar.com/#organization" },
+    areaServed: [
+      { "@type": "City", name: "Tuxtla Gutiérrez" },
+      { "@type": "City", name: "Tijuana" },
+    ],
+    url,
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  },
+];
+---
+
+<BaseLayout
+  title="Examen de la Vista con Optometrista | Ópticas Jarmar"
+  description="Examen de la vista con optometrista en Tuxtla Gutiérrez y Tijuana: cada cuánto revisarte, cómo es la consulta y por qué es más que medir tu graduación. Agenda por WhatsApp."
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(schema)} />
+
+  <style>
+    .hero {
+      background: linear-gradient(135deg, var(--bg) 0%, var(--surface) 100%);
+      color: #fff;
+      padding: 100px 20px 80px;
+      text-align: center;
+    }
+    .hero-tag {
+      display: inline-block;
+      background: rgba(58,143,224,0.2);
+      border: 1px solid var(--accent);
+      color: #fff;
+      border-radius: 100px;
+      padding: 6px 18px;
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+    .hero h1 span { color: var(--accent); }
+    .hero p {
+      font-size: 1.15rem;
+      opacity: 0.85;
+      max-width: 620px;
+      margin: 0 auto 36px;
+      line-height: 1.7;
+    }
+    .btn-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: #fff;
+      padding: 14px 32px;
+      border-radius: 100px;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .btn-cta:hover { opacity: 0.9; transform: translateY(-2px); }
+
+    .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+    .section { padding: 72px 20px; }
+    .section:nth-child(even) { background: #f7f9fc; }
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 3vw, 2.2rem);
+      font-weight: 700;
+      color: var(--bg);
+      margin-bottom: 16px;
+    }
+    .section-title span { color: var(--accent); }
+    .section-sub {
+      color: #4a5568;
+      line-height: 1.7;
+      font-size: 1.05rem;
+      margin-bottom: 36px;
+    }
+    .section-sub a, .nota a { color: var(--accent); font-weight: 600; }
+
+    .checklist {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .checklist li {
+      background: #fff;
+      border: 1.5px solid rgba(58,143,224,0.25);
+      border-radius: 14px;
+      padding: 18px 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 1rem;
+      color: #2d3748;
+      line-height: 1.5;
+    }
+    .checklist li::before {
+      content: "✓";
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* PASO A PASO */
+    .pasos { list-style: none; padding: 0; counter-reset: paso; display: flex; flex-direction: column; gap: 18px; }
+    .pasos li {
+      counter-increment: paso;
+      position: relative;
+      background: #fff;
+      border: 1.5px solid rgba(58,143,224,0.2);
+      border-radius: 16px;
+      padding: 22px 24px 22px 76px;
+    }
+    .pasos li::before {
+      content: counter(paso);
+      position: absolute;
+      left: 22px;
+      top: 22px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--surface);
+      color: #fff;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .pasos h3 { font-family: var(--font-display); font-size: 1.1rem; color: var(--bg); margin-bottom: 6px; }
+    .pasos p { color: #4a5568; line-height: 1.65; }
+    .nota { margin-top: 24px; color: #4a5568; line-height: 1.7; font-size: 0.98rem; }
+
+    /* SUCURSALES */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      color: #fff;
+      border-radius: 18px;
+      padding: 28px 24px;
+    }
+    .card h3 { font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; margin-bottom: 8px; }
+    .card p { font-size: 0.95rem; opacity: 0.85; line-height: 1.6; margin-bottom: 14px; }
+    .card a { color: #fff; font-weight: 600; font-size: 0.95rem; }
+
+    /* FAQ */
+    .faq { display: flex; flex-direction: column; gap: 20px; }
+    .faq-item {
+      background: #fff;
+      border: 1.5px solid rgba(58,143,224,0.2);
+      border-radius: 16px;
+      padding: 24px 28px;
+    }
+    .faq-item h3 {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--bg);
+      margin-bottom: 10px;
+    }
+    .faq-item p { color: #4a5568; line-height: 1.7; font-size: 1rem; }
+
+    .cta-section {
+      background: linear-gradient(135deg, var(--bg) 0%, var(--surface) 100%);
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .cta-section h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .cta-section p { font-size: 1.1rem; opacity: 0.85; margin: 0 auto 36px; max-width: 560px; }
+
+    .back-link {
+      display: block;
+      text-align: center;
+      padding: 28px;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    .back-link:hover { text-decoration: underline; }
+
+    @media (max-width: 520px) {
+      .pasos li { padding: 70px 20px 20px; }
+      .pasos li::before { left: 20px; top: 20px; }
+    }
+    .card.destacada { background: var(--bg); border: 2px solid var(--accent); }
+    .card-link { text-decoration: none; display: block; transition: transform 0.2s; }
+    .card-link:hover { transform: translateY(-3px); }
+    .card-link span { color: #fff; font-weight: 600; font-size: 0.95rem; }
+    .cta-section .btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  </style>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <span class="hero-tag">Tuxtla Gutiérrez · Tijuana</span>
+      <h1>Examen de la <span>Vista</span></h1>
+      <p>Una consulta con optometrista para saber cómo ves y cómo están tus ojos. Desde 1966 la hacemos con calma y te explicamos todo sin tecnicismos, en Chiapas y en Tijuana.</p>
+      <a href="#ciudades" class="btn-cta">Elegir mi ciudad →</a>
+    </div>
+  </section>
+
+  <!-- CADA CUÁNTO -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">¿Cada cuánto conviene <span>revisarte</span>?</h2>
+      <p class="section-sub">Como referencia general, una vez al año. Hay etapas y situaciones en las que vale la pena estar más pendiente:</p>
+      <ul class="checklist">
+        <li><span><strong>Niños desde los 3 años</strong>, antes de entrar a la escuela y cada ciclo escolar</span></li>
+        <li><span><strong>Adolescentes</strong> con cambios frecuentes de graduación</span></li>
+        <li><span><strong>Adultos 40+</strong>, cuando empieza a costar leer de cerca</span></li>
+        <li><span><strong>Personas con diabetes o presión alta</strong>, para vigilar la salud de sus ojos</span></li>
+        <li><span><strong>Antecedentes familiares de glaucoma</strong></span></li>
+        <li><span><strong>Muchas horas frente a pantallas</strong> y ojos cansados al final del día</span></li>
+      </ul>
+      <p class="nota">Más detalle en nuestra guía <a href="/blog/cada-cuanto-hacer-examen-de-la-vista/">¿cada cuánto debes hacerte un examen de la vista?</a> Para los más pequeños, conoce el <a href="/examen-ninos">examen de la vista para niños</a>.</p>
+
+      <CtaCita ciudad="general" servicio="examen de la vista" />
+    </div>
+  </section>
+
+  <!-- COMPLETO VS RÁPIDO -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Más que medir tu <span>graduación</span></h2>
+      <p class="section-sub">Una medición rápida te dice qué número de lente usar. Un examen de la vista completo, además, revisa cómo están tus ojos.</p>
+      <div class="cards">
+        <div class="card">
+          <h3>Medición rápida</h3>
+          <p>Unos minutos para sacar la graduación. Útil para cambiar lentes, pero deja fuera la salud de tus ojos.</p>
+        </div>
+        <div class="card destacada">
+          <h3>Examen completo en Jarmar</h3>
+          <p>Graduación, presión ocular y revisión de la salud de tus ojos con optometrista. Si algo necesita oftalmología, te lo decimos y te canalizamos.</p>
+        </div>
+      </div>
+      <p class="nota">¿Quieres ver cada prueba? Está en <a href="/estudio-de-la-vista">estudio de la vista</a>.</p>
+
+      <CtaCita ciudad="general" servicio="examen de la vista" />
+    </div>
+  </section>
+
+  <!-- CÓMO ES -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Cómo es la <span>consulta</span></h2>
+      <p class="section-sub">Dura entre 30 y 45 minutos y no duele. Al terminar puedes seguir con tu día.</p>
+      <ol class="pasos">
+        <li>
+          <h3>Conversación</h3>
+          <p>Nos cuentas qué notas al ver, cómo usas tus ojos en el día y tus antecedentes de salud.</p>
+        </li>
+        <li>
+          <h3>Graduación y salud ocular</h3>
+          <p>Medimos cómo ves de lejos y de cerca, encontramos tu graduación y revisamos tus ojos con equipo especializado.</p>
+        </li>
+        <li>
+          <h3>Resultados claros</h3>
+          <p>Te explicamos lo que encontramos y te entregamos tu graduación. Si necesitas lentes, te orientamos sin presión.</p>
+        </li>
+      </ol>
+
+      <CtaCita ciudad="general" servicio="examen de la vista" />
+    </div>
+  </section>
+
+  <!-- CIUDADES -->
+  <section class="section" id="ciudades">
+    <div class="container">
+      <h2 class="section-title">Haz tu examen en tu <span>ciudad</span></h2>
+      <p class="section-sub">Mismo estándar en todas nuestras sucursales. Elige la más cercana para ver ubicación y agendar.</p>
+      <div class="cards">
+        <a class="card card-link" href="/tuxtla/examen-de-la-vista">
+          <h3>Tuxtla Gutiérrez, Chiapas</h3>
+          <p>Plaza Crystal y Plaza Cedros (Col. Arboledas).</p>
+          <span>Examen de la vista en Tuxtla →</span>
+        </a>
+        <a class="card card-link" href="/tijuana/examen-de-la-vista">
+          <h3>Tijuana, Baja California</h3>
+          <p>Zona Urbana Río, cerca de la garita. Atención en español e inglés.</p>
+          <span>Examen de la vista en Tijuana →</span>
+        </a>
+      </div>
+
+      <CtaCita ciudad="general" servicio="examen de la vista" />
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Preguntas <span>frecuentes</span></h2>
+      <div class="faq">
+        {faqs.map((f) => (
+          <div class="faq-item">
+            <h3>{f.q}</h3>
+            <p>{f.a}</p>
+          </div>
+        ))}
+      </div>
+
+      <CtaCita ciudad="general" servicio="examen de la vista" />
+    </div>
+  </section>
+
+  <GuiasCiudad servicio="estudio-de-la-vista" />
+
+  <!-- CTA FINAL -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>¿Cuándo fue tu último examen de la vista?</h2>
+      <p>Escríbenos por WhatsApp a la sucursal de tu ciudad y te damos horario.</p>
+      <div class="btns">
+        <a href="https://wa.me/529611855475?text=Hola%2C%20quiero%20agendar%20un%20examen%20de%20la%20vista%20en%20%C3%93pticas%20Jarmar%20Tuxtla." target="_blank" rel="noopener" class="btn-cta">Agendar en Tuxtla</a>
+        <a href="https://wa.me/526645791970?text=Hola%2C%20quiero%20agendar%20un%20examen%20de%20la%20vista%20en%20%C3%93pticas%20Jarmar%20Tijuana." target="_blank" rel="noopener" class="btn-cta">Agendar en Tijuana</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

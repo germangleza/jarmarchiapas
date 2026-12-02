@@ -28,11 +28,13 @@ export const GET: APIRoute = async () => {
   // Auto-discovers all static .astro pages — no manual list to maintain
   const pageFiles = import.meta.glob("./**/*.astro");
   const skip = /\[|404/; // exclude dynamic routes and 404
+  // Páginas con <meta name="robots" content="noindex"> (landings de pago): no van al sitemap.
+  const noindex = new Set(["./tijuana/examen.astro"]);
 
   const today = new Date().toISOString().split("T")[0];
 
   const staticUrls = Object.keys(pageFiles)
-    .filter((p) => !skip.test(p))
+    .filter((p) => !skip.test(p) && !noindex.has(p))
     .map((p) => {
       const url = pathToUrl(p);
       return {

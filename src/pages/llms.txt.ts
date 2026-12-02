@@ -20,6 +20,13 @@ export const GET: APIRoute = async () => {
 - [Tijuana — Baja California](${site.url}/tijuana/): Sucursal Zona Urbana Río. Clínica Óptica Boutique de referencia en Tijuana.
 - [Nuestra Historia](${site.url}/historia/): 60 años de historia, de Tuxtla Gutiérrez (1966) a Tijuana. Tres generaciones cuidando la visión de México.
 
+## Examen de la vista
+
+- [Examen de la vista](${site.url}/examen-de-la-vista/): Consulta con optometrista (30 a 45 minutos): graduación y revisión de la salud de los ojos, con resultados explicados sin tecnicismos. Cada cuánto revisarse y dónde agendar en Tuxtla Gutiérrez o Tijuana.
+- [Examen de la vista en Tuxtla Gutiérrez](${site.url}/tuxtla/examen-de-la-vista/): Examen de la vista con optometrista en Plaza Crystal y Plaza Cedros (Col. Arboledas), Tuxtla Gutiérrez, Chiapas. Cómo es la consulta paso a paso. Agenda por WhatsApp.
+- [Examen de la vista en Tijuana](${site.url}/tijuana/examen-de-la-vista/): Examen de la vista con optometrista en Zona Urbana Río, Tijuana, cerca de la garita; atención en español e inglés. Cómo es la consulta paso a paso. Agenda por WhatsApp.
+- [Estudio de la vista](${site.url}/estudio-de-la-vista/): Lista de pruebas del examen visual completo (agudeza visual, refracción, presión ocular, salud ocular). Versiones para [Tuxtla](${site.url}/tuxtla/estudio-de-la-vista/) y [Tijuana](${site.url}/tijuana/estudio-de-la-vista/).
+
 ## Optometristas
 
 - [Opt. Jorge Aranda Tello](${site.url}/jorgearanda/): Optometría y Contactología Especializada. Sucursales Chiapas y Tijuana.

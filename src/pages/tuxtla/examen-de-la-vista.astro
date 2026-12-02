@@ -1,7 +1,7 @@
 ---
 // Examen de la vista en Tuxtla Gutiérrez — página orgánica (keyword "examen de la vista Tuxtla Gutiérrez").
 // Complementa /tuxtla/estudio-de-la-vista sin repetirla: aquí el enfoque es la experiencia del
-// paciente (señales, paso a paso, cómo prepararse, sucursales). La lista técnica de pruebas vive en
+// paciente (señales, paso a paso, sucursales). La lista técnica de pruebas vive en
 // la página de estudio. Las FAQ visibles y su FAQPage JSON-LD salen del mismo arreglo `faqs`.
 import CtaCita from "../../components/CtaCita.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     q: "¿Cuánto dura el examen de la vista?",
-    a: "Entre 30 y 45 minutos, según las pruebas que necesites. Si el optometrista considera necesario dilatar la pupila, la consulta puede extenderse y conviene que no manejes justo después.",
+    a: "Entre 30 y 45 minutos, según las pruebas que necesites. Al terminar puedes regresar a tus actividades normales.",
   },
   {
     q: "¿El examen de la vista duele?",
@@ -61,9 +61,9 @@ const schema = [
 
 <BaseLayout
   title="Examen de la Vista en Tuxtla Gutiérrez | Ópticas Jarmar"
-  description="Examen de la vista en Tuxtla Gutiérrez con optometrista: qué pasa en tu cita, cómo prepararte y en qué sucursal atenderte (Plaza Crystal y Plaza Cedros). Agenda por WhatsApp."
+  description="Examen de la vista en Tuxtla Gutiérrez con optometrista: qué pasa en tu cita, paso a paso, y en qué sucursal atenderte (Plaza Crystal y Plaza Cedros). Agenda por WhatsApp."
 >
-  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(schema)} />
 
   <style>
     .hero {
@@ -311,24 +311,6 @@ const schema = [
         </li>
       </ol>
       <p class="nota">¿Quieres ver la lista técnica de pruebas? Está en nuestra página de <a href="/tuxtla/estudio-de-la-vista">estudio de la vista en Tuxtla</a>.</p>
-
-      <CtaCita ciudad="tuxtla" servicio="examen de la vista" />
-    </div>
-  </section>
-
-  <!-- PREPARARTE -->
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title">Qué llevar a tu <span>cita</span></h2>
-      <p class="section-sub">No necesitas preparación especial, pero esto ayuda a que tu examen sea más completo:</p>
-      <ul class="checklist">
-        <li>Tus lentes actuales (aunque ya no te sirvan)</li>
-        <li>Si usas lentes de contacto, la caja o la receta</li>
-        <li>La lista de medicamentos que tomas</li>
-        <li>Tu póliza o carta de seguro, si tienes beneficio de visión</li>
-        <li>Alguien que maneje, por si se necesita dilatar la pupila</li>
-        <li>Tus dudas anotadas: ninguna pregunta sobra</li>
-      </ul>
 
       <CtaCita ciudad="tuxtla" servicio="examen de la vista" />
     </div>

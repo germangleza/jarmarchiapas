@@ -13,7 +13,7 @@ servicios: ["estudio-de-la-vista"]
 
 Tijuana tiene muchas opciones para atención visual: cadenas de ópticas, consultorios en plazas comerciales, farmacias con medición rápida, clínicas especializadas. La variedad es amplia — y la diferencia entre unas y otras también.
 
-Si buscas un [examen de la vista completo](/tijuana/estudio-de-la-vista) que realmente te diga cómo están tus ojos, hay criterios concretos que vale la pena revisar antes de elegir.
+Si buscas un [examen de la vista completo](/tijuana/examen-de-la-vista) que realmente te diga cómo están tus ojos, hay criterios concretos que vale la pena revisar antes de elegir.
 
 ---
 
@@ -64,7 +64,7 @@ Si el examen no cubre la salud ocular — no solo la graduación — no es un ex
 
 **Ópticas Jarmar** cuenta con una clínica en la Zona Urbana Río de Tijuana, una de las zonas más accesibles de la ciudad para residentes locales y para quienes cruzan desde San Diego o el sur de California.
 
-Ofrecemos [exámenes de la vista completos](/tijuana/estudio-de-la-vista) realizados por optometristas con formación especializada, con equipo de diagnóstico actualizado que incluye topografía corneal para casos que lo requieren. También contamos con servicios específicos como [examen visual infantil](/tijuana/examen-ninos), adaptación de [lentes esclerales](/tijuana/lentes-esclerales) para condiciones como queratocono u ojo seco severo, y una amplia selección de [lentes graduados](/tijuana/lentes-graduados) y [lentes de sol](/tijuana/lentes-de-sol) con protección UV certificada.
+Ofrecemos [exámenes de la vista completos](/tijuana/examen-de-la-vista) realizados por optometristas con formación especializada, con equipo de diagnóstico actualizado que incluye topografía corneal para casos que lo requieren. También contamos con servicios específicos como [examen visual infantil](/tijuana/examen-ninos), adaptación de [lentes esclerales](/tijuana/lentes-esclerales) para condiciones como queratocono u ojo seco severo, y una amplia selección de [lentes graduados](/tijuana/lentes-graduados) y [lentes de sol](/tijuana/lentes-de-sol) con protección UV certificada.
 
 **Dirección:** Zona Urbana Río, Tijuana, B.C.  
 **Horario:** Lunes a viernes 10:00–18:00 · Sábado 10:00–15:00

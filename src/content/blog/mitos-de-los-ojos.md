@@ -35,7 +35,7 @@ Hay creencias sobre la salud visual que se repiten de generación en generación
 
 ## Mito 6: Si ves bien, no necesitas revisión ocular
 
-**Falso, y es uno de los más peligrosos.** Condiciones como el glaucoma o la degeneración macular temprana no producen síntomas visibles hasta que el daño es significativo. Un [examen de la vista](/tijuana/estudio-de-la-vista) periódico permite detectarlas antes de que afecten la calidad de vida. La recomendación general es una revisión cada 1 o 2 años, incluso sin síntomas.
+**Falso, y es uno de los más peligrosos.** Condiciones como el glaucoma o la degeneración macular temprana no producen síntomas visibles hasta que el daño es significativo. Un [examen de la vista](/examen-de-la-vista) periódico permite detectarlas antes de que afecten la calidad de vida. La recomendación general es una revisión cada 1 o 2 años, incluso sin síntomas.
 
 ## Mito 7: Los ojos cafés tienen mejor vista que los ojos claros
 
@@ -53,4 +53,4 @@ Estos síntomas sí requieren revisión pronto, no en algún momento:
 
 ## Una revisión a tiempo marca la diferencia
 
-En **Ópticas Jarmar** realizamos [exámenes de la vista](/tijuana/estudio-de-la-vista) completos en nuestras clínicas de [Chiapas](/tuxtla/estudio-de-la-vista) (Plaza Cedros y Plaza Crystal) y [Tijuana](/tijuana/estudio-de-la-vista) (Zona Urbana Río). Si tienes dudas sobre tu salud visual o llevas más de un año sin revisión, te recomendamos agendar una consulta — muchas condiciones se tratan mejor cuando se detectan temprano.
+En **Ópticas Jarmar** realizamos [exámenes de la vista](/tijuana/examen-de-la-vista) completos en nuestras clínicas de [Chiapas](/tuxtla/estudio-de-la-vista) (Plaza Cedros y Plaza Crystal) y [Tijuana](/tijuana/estudio-de-la-vista) (Zona Urbana Río). Si tienes dudas sobre tu salud visual o llevas más de un año sin revisión, te recomendamos agendar una consulta — muchas condiciones se tratan mejor cuando se detectan temprano.

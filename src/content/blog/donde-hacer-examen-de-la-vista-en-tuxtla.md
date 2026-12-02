@@ -13,7 +13,7 @@ servicios: ["estudio-de-la-vista"]
 
 Tuxtla tiene de todo: cadenas nacionales de ópticas, consultorios en plazas comerciales, farmacias con medición rápida y ópticas de barrio. La variedad es amplia — y la diferencia entre una revisión de 10 minutos y un examen clínico completo, también.
 
-Si lo que buscas es un [examen de la vista completo](/tuxtla/estudio-de-la-vista) que realmente te diga cómo están tus ojos —y no solo una graduación para venderte lentes— hay criterios concretos que conviene revisar antes de elegir.
+Si lo que buscas es un [examen de la vista completo](/tuxtla/examen-de-la-vista) que realmente te diga cómo están tus ojos —y no solo una graduación para venderte lentes— hay criterios concretos que conviene revisar antes de elegir.
 
 ---
 
@@ -70,7 +70,7 @@ Encuentra mapas y botones de cita de ambas sucursales en [ubicaciones y citas](/
 
 ¿Dónde hacerte un examen de la vista en Tuxtla Gutiérrez? Donde te examine un optometrista certificado, con equipo clínico, tiempo suficiente y respaldo médico. En Ópticas Jarmar lo hacemos así desde hace 60 años — y nos encantaría que lo comprobaras.
 
-[Agendar mi examen en Tuxtla](https://wa.me/529611855475?text=Hola%2C+quiero+agendar+un+examen+de+la+vista+en+%C3%93pticas+Jarmar.) · [Conoce el servicio completo](/tuxtla/estudio-de-la-vista)
+[Agendar mi examen en Tuxtla](https://wa.me/529611855475?text=Hola%2C+quiero+agendar+un+examen+de+la+vista+en+%C3%93pticas+Jarmar.) · [Cómo es tu examen de la vista en Tuxtla](/tuxtla/examen-de-la-vista)
 
 ---
 

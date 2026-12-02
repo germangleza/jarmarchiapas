@@ -38,7 +38,7 @@ Lo barato puede salir caro cuando la graduación viene mal tomada o la mica no e
 - **Servicio postventa**: ajustes, adaptación y seguimiento.
 - **Trayectoria comprobable**: reseñas, años en la ciudad, pacientes que regresan.
 
-Si quieres profundizar en la parte del examen, escribimos una guía completa: [¿dónde hacer un examen de la vista en Tuxtla?](/blog/donde-hacer-examen-de-la-vista-en-tuxtla/) También puedes ver qué incluye nuestro [examen de la vista en Tuxtla](/tuxtla/estudio-de-la-vista).
+Si quieres profundizar en la parte del examen, escribimos una guía completa: [¿dónde hacer un examen de la vista en Tuxtla?](/blog/donde-hacer-examen-de-la-vista-en-tuxtla/) También puedes ver qué incluye nuestro [examen de la vista en Tuxtla](/tuxtla/examen-de-la-vista).
 
 ## Lo que encuentras en Ópticas Jarmar
 

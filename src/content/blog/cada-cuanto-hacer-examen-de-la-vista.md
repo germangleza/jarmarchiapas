@@ -11,7 +11,7 @@ servicios: ["estudio-de-la-vista"]
 
 ## ¿Con qué frecuencia hacerse un examen de la vista?
 
-No existe una sola respuesta para todos. La frecuencia recomendada para un [examen de la vista](/tijuana/estudio-de-la-vista) depende de la edad, el estado de salud ocular y general, si ya se usa corrección visual, y si hay factores de riesgo específicos que requieran mayor vigilancia.
+No existe una sola respuesta para todos. La frecuencia recomendada para un [examen de la vista](/examen-de-la-vista) depende de la edad, el estado de salud ocular y general, si ya se usa corrección visual, y si hay factores de riesgo específicos que requieran mayor vigilancia.
 
 Lo que sí es claro es que la mayoría de las personas se revisa con menos frecuencia de la que debería. Y que "si no veo mal, estoy bien" es uno de los [mitos más peligrosos sobre la salud visual](/blog/mitos-de-los-ojos/), porque condiciones como el glaucoma o la degeneración macular temprana no producen síntomas hasta etapas avanzadas.
 
@@ -113,6 +113,6 @@ Si llevas más de dos años sin revisión, independientemente de tu edad o situa
 
 ## Dónde revisarte en Chiapas o Tijuana
 
-En **Ópticas Jarmar** realizamos [exámenes de la vista completos](/tijuana/estudio-de-la-vista) con evaluación de salud ocular, no solo medición de graduación. Estamos en [Chiapas](/tuxtla/estudio-de-la-vista) (Plaza Cedros y Plaza Crystal) y [Tijuana](/tijuana/estudio-de-la-vista) (Zona Urbana Río).
+En **Ópticas Jarmar** realizamos [exámenes de la vista completos](/examen-de-la-vista) con evaluación de salud ocular, no solo medición de graduación. Estamos en [Chiapas](/tuxtla/estudio-de-la-vista) (Plaza Cedros y Plaza Crystal) y [Tijuana](/tijuana/estudio-de-la-vista) (Zona Urbana Río).
 
 Si no sabes cuándo fue tu última revisión o tienes dudas sobre la frecuencia adecuada para tu caso, escríbenos — podemos orientarte antes de agendar.

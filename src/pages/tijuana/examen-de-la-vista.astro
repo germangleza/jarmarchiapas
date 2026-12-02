@@ -2,7 +2,7 @@
 // Examen de la vista en Tijuana — página orgánica (keyword "examen de la vista Tijuana").
 // Distinta de /tijuana/examen (landing de Google Ads, noindex) y complementaria de
 // /tijuana/estudio-de-la-vista: aquí el enfoque es la experiencia del paciente (señales, consulta
-// paso a paso, qué llevar, ubicación y atención en inglés). Las FAQ visibles y su FAQPage JSON-LD
+// paso a paso, ubicación y atención en inglés). Las FAQ visibles y su FAQPage JSON-LD
 // salen del mismo arreglo `faqs`.
 import CtaCita from "../../components/CtaCita.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
@@ -20,7 +20,7 @@ const faqs = [
   },
   {
     q: "¿Cuánto tiempo debo apartar para el examen?",
-    a: "La consulta dura entre 30 y 45 minutos, según las pruebas que necesites. Si el optometrista considera necesario dilatar la pupila puede tardar un poco más, y conviene que alguien más maneje de regreso.",
+    a: "La consulta dura entre 30 y 45 minutos, según las pruebas que necesites. Al terminar puedes regresar a tus actividades normales, o a cruzar de vuelta.",
   },
   {
     q: "¿Atienden en inglés?",
@@ -62,9 +62,9 @@ const schema = [
 
 <BaseLayout
   title="Examen de la Vista en Tijuana | Ópticas Jarmar Zona Río"
-  description="Examen de la vista en Tijuana con optometrista, en Zona Río y cerca de la garita. Qué pasa en tu consulta, qué llevar y atención en inglés. Agenda por WhatsApp."
+  description="Examen de la vista en Tijuana con optometrista, en Zona Río y cerca de la garita. Qué pasa en tu consulta, paso a paso, y atención en inglés. Agenda por WhatsApp."
 >
-  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(schema)} />
 
   <style>
     .hero {
@@ -312,24 +312,6 @@ const schema = [
         </li>
       </ol>
       <p class="nota">Si quieres el detalle técnico de cada prueba, revisa nuestra página de <a href="/tijuana/estudio-de-la-vista">estudio de la vista en Tijuana</a>.</p>
-
-      <CtaCita ciudad="tijuana" servicio="examen de la vista" />
-    </div>
-  </section>
-
-  <!-- PREPARARTE -->
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title">Antes de <span>venir</span></h2>
-      <p class="section-sub">Con esto a la mano tu examen es más completo y aprovechas mejor la visita:</p>
-      <ul class="checklist">
-        <li>Tus lentes actuales y, si usas, tus lentes de contacto</li>
-        <li>Tu receta anterior, aunque sea de otra óptica o de EE.UU.</li>
-        <li>La lista de medicamentos que tomas</li>
-        <li>Tu póliza o carta de seguro, si tienes beneficio de visión</li>
-        <li>Alguien que maneje, por si se necesita dilatar la pupila</li>
-        <li>Tiempo extra si vas a cruzar la frontera de regreso</li>
-      </ul>
 
       <CtaCita ciudad="tijuana" servicio="examen de la vista" />
     </div>

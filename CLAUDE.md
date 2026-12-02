@@ -31,7 +31,7 @@ Es un sitio de **vertical salud**: no dar diagnósticos, no prometer resultados,
 
 Los servicios viven en **3 niveles**:
 
-- **Genérica** (sin ciudad): `/lentes-esclerales`, `/estudio-de-la-vista`, `/lentes-graduados`, `/lentes-de-contacto`, `/lentes-de-sol`, `/lentes-luz-azul`, `/examen-ninos`
+- **Genérica** (sin ciudad): `/lentes-esclerales`, `/estudio-de-la-vista`, `/examen-de-la-vista`, `/lentes-graduados`, `/lentes-de-contacto`, `/lentes-de-sol`, `/lentes-luz-azul`, `/examen-ninos`
 - **Tuxtla (Chiapas)**: `/tuxtla/<servicio>`
 - **Tijuana**: `/tijuana/<servicio>`
 - **Inglés** (Tijuana / cross-border): `/en/tijuana/<service>`

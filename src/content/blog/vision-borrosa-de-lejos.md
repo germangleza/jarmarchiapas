@@ -104,7 +104,7 @@ Los niños casi nunca se quejan de ver borroso porque no saben que lo que ven no
 
 ## ¿Qué hacer si ves borroso de lejos?
 
-El primer paso siempre es el mismo: **un [examen de la vista](/tijuana/estudio-de-la-vista) completo**. No hay forma de saber con certeza si la causa es miopía, astigmatismo, cambio de graduación u otra condición sin una evaluación clínica que incluya:
+El primer paso siempre es el mismo: **un [examen de la vista](/examen-de-la-vista) completo**. No hay forma de saber con certeza si la causa es miopía, astigmatismo, cambio de graduación u otra condición sin una evaluación clínica que incluya:
 
 - Medición de agudeza visual
 - Refracción objetiva y subjetiva

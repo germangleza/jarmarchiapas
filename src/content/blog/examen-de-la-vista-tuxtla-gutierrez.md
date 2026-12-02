@@ -62,7 +62,7 @@ Para la mayoría de las personas, **una revisión al año** — y con mayor raz�
 
 La forma más rápida es por WhatsApp — te confirmamos horario en el momento:
 
-[Agendar en Plaza Cedros](https://wa.me/529612406013?text=Hola%2C+quiero+agendar+un+examen+de+la+vista+en+%C3%93pticas+Jarmar+Plaza+Cedros.) · [Agendar en Plaza Crystal](https://wa.me/529611855475?text=Hola%2C+quiero+agendar+un+examen+de+la+vista+en+%C3%93pticas+Jarmar+Plaza+Crystal.) · [Conoce el servicio completo](/tuxtla/estudio-de-la-vista)
+[Agendar en Plaza Cedros](https://wa.me/529612406013?text=Hola%2C+quiero+agendar+un+examen+de+la+vista+en+%C3%93pticas+Jarmar+Plaza+Cedros.) · [Agendar en Plaza Crystal](https://wa.me/529611855475?text=Hola%2C+quiero+agendar+un+examen+de+la+vista+en+%C3%93pticas+Jarmar+Plaza+Crystal.) · [Cómo es tu examen de la vista en Tuxtla](/tuxtla/examen-de-la-vista)
 
 ---
 

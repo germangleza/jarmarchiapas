@@ -59,7 +59,7 @@ Es una de las consultas más comunes. No siempre hay que dejar los lentes de con
 
 ## ¿Cuándo conviene ir con un optometrista?
 
-Acude si la molestia dura más de unos días, si usas lentes de contacto y ya no los toleras, si tu visión fluctúa o si las gotas de farmacia no te alivian. En un [examen de la vista en Zona Río](/tijuana/estudio-de-la-vista/) revisamos tu graduación, tus hábitos visuales y el estado de la superficie del ojo. Cuando el problema requiere manejo médico, te orientamos para que lo valore un oftalmólogo.
+Acude si la molestia dura más de unos días, si usas lentes de contacto y ya no los toleras, si tu visión fluctúa o si las gotas de farmacia no te alivian. En un [examen de la vista en Zona Río](/tijuana/examen-de-la-vista) revisamos tu graduación, tus hábitos visuales y el estado de la superficie del ojo. Cuando el problema requiere manejo médico, te orientamos para que lo valore un oftalmólogo.
 
 ## ¿Los lentes esclerales sirven para el ojo seco?
 

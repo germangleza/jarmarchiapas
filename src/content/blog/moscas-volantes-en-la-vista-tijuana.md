@@ -98,7 +98,7 @@ Si tienes diabetes, las moscas nuevas son una razón más para revisarte: en [di
 
 Somos una Clínica Óptica Boutique fundada en 1966, con 4.9★ en Google y más de 880 reseñas (total de la marca). En nuestra sucursal de [Tijuana](/tijuana/) estamos en David Alfaro Siqueiros #2795, local 101, Zona Urbana Río, con estacionamiento para pacientes. Atendemos de lunes a viernes de 10:00 a 18:00 y sábados de 10:00 a 15:00, en español e inglés.
 
-Nuestro examen de la vista completo dura de 30 a 45 minutos e incluye la revisión de párpados y córnea con lámpara de hendidura y el fondo de ojo con pupila dilatada. Si incluye dilatación, puede extenderse hasta 60 minutos y te recomendamos ir acompañado si manejas, porque la visión puede quedar borrosa por un rato. Si detectamos algo que requiere oftalmología, te lo decimos con claridad y te orientamos para que te valoren a tiempo. Aceptamos el beneficio de visión de cualquier aseguradora, y si vives en Estados Unidos puedes recoger tus lentes en Zona Río o recibirlos en tu domicilio.
+Nuestro examen de la vista completo dura de 30 a 45 minutos e incluye la revisión de párpados y córnea con lámpara de hendidura y la revisión del fondo de ojo. Conoce cómo es la consulta en [examen de la vista en Tijuana](/tijuana/examen-de-la-vista). Si detectamos algo que requiere oftalmología, te lo decimos con claridad y te orientamos para que te valoren a tiempo. Aceptamos el beneficio de visión de cualquier aseguradora, y si vives en Estados Unidos puedes recoger tus lentes en Zona Río o recibirlos en tu domicilio.
 
 Importante: si hoy tienes destellos, una sombra o una lluvia de moscas nuevas, no esperes una cita de rutina; acude a urgencias o con un oftalmólogo.
 
