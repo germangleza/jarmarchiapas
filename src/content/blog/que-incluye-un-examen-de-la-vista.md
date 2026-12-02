@@ -87,7 +87,7 @@ Esta es la parte que distingue una evaluación completa de una simple medición 
 Mide la presión del líquido dentro del ojo. Valores elevados sin síntomas son el principal signo de riesgo de glaucoma. Esta prueba es indolora y toma segundos.
 
 **Segmento posterior (fondo de ojo):**
-Permite ver la retina, el nervio óptico y los vasos sanguíneos. En personas con diabetes, hipertensión o antecedentes de problemas retinianos, esta evaluación es crítica. Puede requerir dilatación pupilar para una mejor visualización.
+Permite ver la retina, el nervio óptico y los vasos sanguíneos. En personas con diabetes, hipertensión o antecedentes de problemas retinianos, esta evaluación es crítica.
 
 ---
 

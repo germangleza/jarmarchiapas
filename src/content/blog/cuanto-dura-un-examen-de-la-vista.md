@@ -40,7 +40,7 @@ Se evalúa cómo trabajan los dos ojos en conjunto: coordinación, convergencia,
 Examen del segmento anterior del ojo (párpados, conjuntiva, córnea, cristalino) y medición de la presión intraocular. Esta parte no ocurre en revisiones rápidas — y es donde se detectan condiciones como cataratas incipientes, signos de queratocono o riesgo de glaucoma.
 
 **Fondo de ojo · 3–5 minutos (si aplica)**
-Evaluación de la retina y el nervio óptico. En pacientes con diabetes, hipertensión o antecedentes de problemas retinianos, puede requerir dilatación pupilar, lo que añade tiempo de espera (15–20 minutos adicionales) antes de que la dilatación haga efecto.
+Evaluación de la retina y el nervio óptico, especialmente importante en pacientes con diabetes, hipertensión o antecedentes de problemas retinianos. En Ópticas Jarmar no dilatamos la pupila, así que esta parte no agrega tiempo de espera.
 
 **Explicación de resultados y recomendación · 5–8 minutos**
 El optometrista explica lo que encontró, la prescripción óptica, las opciones de corrección disponibles y con qué frecuencia deberías volver.
@@ -54,7 +54,6 @@ Algunos casos requieren más tiempo que el promedio:
 - **Primera revisión** — sin historial previo en la clínica, la recopilación de información es más detallada
 - **Niños** — el [examen visual infantil](/tijuana/examen-ninos) usa herramientas y técnicas adaptadas que requieren más paciencia y tiempo; los niños menores de 5 años pueden necesitar pruebas adicionales de función visual
 - **Sospecha de queratocono u otras condiciones corneales** — se agrega topografía corneal, que puede tardar 5–10 minutos adicionales
-- **Dilatación pupilar** — si el optometrista decide dilatar para ver mejor el fondo de ojo, se añaden 15–20 minutos de espera antes de continuar
 - **Adaptación de lentes especiales** — si la cita incluye valoración para [lentes esclerales](/tijuana/lentes-esclerales), el proceso de prueba de lentes diagnósticos requiere tiempo adicional
 
 ---
@@ -69,13 +68,12 @@ Eso no es un examen completo — es una medición de graduación. Útil en algun
 
 ## ¿Necesito tiempo libre para ir al examen?
 
-Sí, con ciertos matices:
+Basta con apartar el tiempo de la consulta:
 
-- Si no se requiere dilatación pupilar, puedes volver a tu actividad normal inmediatamente después
-- Si se realiza dilatación, la visión cercana y la sensibilidad a la luz pueden quedar afectadas entre 2 y 4 horas, dependiendo del medicamento y de cada persona; no es recomendable conducir en ese período
+- En Ópticas Jarmar no dilatamos la pupila, así que al terminar puedes volver a tu actividad normal, incluido manejar
 - Si el examen incluye anestesia tópica para la tonometría de aplanación, el efecto desaparece en minutos
 
-En la mayoría de los exámenes de rutina sin dilatación, reservar una hora es suficiente — incluyendo tiempo de espera y la consulta.
+Para un examen de rutina, reservar una hora es suficiente — incluyendo tiempo de espera y la consulta.
 
 ---
 
