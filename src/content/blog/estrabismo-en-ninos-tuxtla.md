@@ -74,7 +74,7 @@ El [Manual MSD](https://www.msdmanuals.com/es/hogar/salud-infantil/trastornos-oc
 
 El tratamiento del estrabismo depende del tipo, de la edad del niño y de la causa, y lo define el especialista. De acuerdo con la [AAO](https://www.aao.org/salud-ocular/enfermedades/estrabismo-infantil) y [KidsHealth](https://kidshealth.org/es/parents/strabismus.html), las opciones más comunes son:
 
-1. **Lentes graduados.** En algunos niños, sobre todo cuando la desviación hacia dentro está relacionada con hipermetropía, los lentes pueden ayudar a alinear los ojos.
+1. **Lentes graduados.** En algunos niños, sobre todo cuando la desviación hacia dentro está relacionada con [hipermetropía](/blog/hipermetropia-que-es-sintomas-lentes/), los lentes pueden ayudar a alinear los ojos.
 2. **Parche o gotas en el ojo con mejor visión.** Se usan para que el ojo más débil trabaje y desarrolle su visión. Su indicación y el tiempo de uso los define el oftalmólogo.
 3. **Cirugía de los músculos del ojo.** Cuando lo anterior no basta, un oftalmólogo puede ajustar los músculos para alinear los ojos. La AAO aclara que la cirugía no sustituye a los lentes, el parche o las gotas cuando también se recomiendan.
 
