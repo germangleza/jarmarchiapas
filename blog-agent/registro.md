@@ -19,6 +19,7 @@ Fotos de los últimos 3 posts: `jarmar-eyewear-coleccion.jpg`, `optica-jarmar-ti
 | 7 | 2026-11-27 | Tijuana | /blog/moscas-volantes-en-la-vista-tijuana/ | moscas volantes en la vista | miodesopsias, manchas flotantes en los ojos, destellos de luz en el ojo | atencion-opticas-jarmar.jpg |
 | 8 | 2026-11-30 | Chiapas | /blog/estrabismo-en-ninos-tuxtla/ | estrabismo en niños | ojo desviado en niños, ojos bizcos, pseudoestrabismo | opt-hector-pineda-jarmar.jpeg |
 | 9 | 2026-12-02 | General | /blog/hipermetropia-que-es-sintomas-lentes/ | hipermetropía | hipermetropía síntomas, hipermetropía en niños, lentes para hipermetropía | consulta-visual-jarmar.jpg |
+| 10 | 2026-12-04 | Tijuana | /blog/vision-doble-tijuana-senales-de-alarma/ | visión doble | diplopía, visión doble en un ojo, visión doble repentina | examen-vista-jarmar-tijuana.jpg |
 
 Nota (#4): tocaba Tijuana, pero el tema del backlog "cuidar y limpiar lentes de contacto blandos" aplica igual en las dos ciudades, así que se publicó como **General** (enlaza a ambas). El siguiente post de ciudad sigue siendo de **Tijuana**.
 
@@ -31,3 +32,5 @@ Nota (#7): post de Tijuana tras el de Chiapas #6. El siguiente toca **Chiapas**.
 Nota (#8): post de Chiapas tras el de Tijuana #7. El siguiente toca **Tijuana** (o un **General**, que no se publica desde el #4).
 
 Nota (#9): General tras el Chiapas #8 (no había General desde el #4). El siguiente toca **Tijuana** (alternancia tras el último de ciudad, Chiapas #8).
+
+Nota (#10): Tijuana tras el General #9 (alternancia: el último de ciudad fue Chiapas #8). El siguiente toca **Chiapas**.

@@ -86,7 +86,7 @@ Si las moscas aparecen de golpe o vienen con destellos, sigue estos pasos mientr
 4. **No manejes** si tu visión está afectada; pide que alguien te lleve.
 5. **No te frotes los ojos** ni te pongas gotas sin indicación de un profesional.
 
-Llevar esta información ahorra tiempo en la consulta. Si además tu visión se volvió borrosa de pronto, revisa nuestra guía de [visión borrosa repentina en Tijuana](/blog/vision-borrosa-repentina-tijuana-cuando-acudir/).
+Llevar esta información ahorra tiempo en la consulta. Si además tu visión se volvió borrosa de pronto, revisa nuestra guía de [visión borrosa repentina en Tijuana](/blog/vision-borrosa-repentina-tijuana-cuando-acudir/). Y si lo que notas es que ves doble, consulta nuestra guía de [visión doble en Tijuana](/blog/vision-doble-tijuana-senales-de-alarma/).
 
 ## ¿Quién revisa las moscas volantes: optometrista u oftalmólogo?
 
