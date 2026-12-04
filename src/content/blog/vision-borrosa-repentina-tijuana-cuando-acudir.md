@@ -21,7 +21,7 @@ Acude a urgencias o con un oftalmólogo **ese mismo día** si la borrosidad lleg
 - Una sombra o cortina que cubre parte de lo que ves.
 - Destellos de luz o muchas más "moscas volantes" de lo habitual (en [moscas volantes en la vista](/blog/moscas-volantes-en-la-vista-tijuana/) explicamos cuándo son normales y cuándo no).
 - Dolor de ojo intenso, náuseas o vómito.
-- Debilidad, cara caída o dificultad para hablar al mismo tiempo que ves borroso.
+- Debilidad, cara caída o dificultad para hablar al mismo tiempo que ves borroso, o visión doble que aparece de repente (en [visión doble en Tijuana](/blog/vision-doble-tijuana-senales-de-alarma/) explicamos cómo distinguirla y cuándo es urgente).
 - Un golpe en el ojo o contacto con un químico.
 - Ojo rojo y doloroso si usas lentes de contacto: quítalos y consulta pronto.
 
