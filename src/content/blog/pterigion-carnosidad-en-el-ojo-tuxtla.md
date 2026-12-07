@@ -54,7 +54,7 @@ Distinguirlos a simple vista en el espejo no es confiable. Se observa en consult
 
 Muchas personas no sienten nada y solo notan la carnosidad al verse en el espejo. Cuando hay molestias, suelen ser:
 
-- Ojo rojo o irritado, sobre todo después de estar al sol o en el viento.
+- Ojo rojo o irritado, sobre todo después de estar al sol o en el viento (no todo ojo rojo es pterigión: lee [conjuntivitis y ojo rojo en Tuxtla](/blog/conjuntivitis-ojo-rojo-tuxtla/) para distinguir otras causas).
 - Ardor, comezón o sensación de arenilla.
 - Ojo seco o lagrimeo.
 - Visión borrosa o cambios en la graduación, si el tejido crece sobre la córnea y altera su forma (por ejemplo, aparece o aumenta el astigmatismo).
