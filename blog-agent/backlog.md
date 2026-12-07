@@ -14,7 +14,7 @@ Tijuana. Si un tema nuevo ya existe para la otra ciudad, no se agrega aquí.
 - [x] Lentes de lectura de farmacia vs. lentes graduados en Tuxtla
 - [x] Lentes de sol para niños en Tuxtla: protección UV desde pequeños
 - [x] Estrabismo y ojo desviado en niños: señales para revisar en Tuxtla
-- [ ] Conjuntivitis y ojo rojo en Tuxtla: cuándo acudir y qué no hacer (derivación)
+- [x] Conjuntivitis y ojo rojo en Tuxtla: cuándo acudir y qué no hacer (derivación)
 - [ ] Orzuelo y chalazión: qué son y cuándo revisarlos en Tuxtla
 - [ ] Cada cuánto cambiar tus lentes graduados en Tuxtla (micas rayadas, graduación vieja)
 - [ ] Óptica en Plaza Crystal, Tuxtla (enlazar `/tuxtla/plaza-crystal/`; solo datos verificables del sitio)
