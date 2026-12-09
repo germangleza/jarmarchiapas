@@ -48,6 +48,8 @@ Evaluar a un niño no es aplicarle el examen de un adulto en versión pequeña. 
 
 Al final te explicamos los resultados con claridad: si necesita lentes, para qué los necesita y cada cuándo conviene revisarlo. Y si detectamos algo que requiere atención médica oftalmológica, te lo decimos y te orientamos — nuestra prioridad es la salud visual del niño, no venderte un armazón.
 
+Si tu hijo confunde colores con frecuencia o hay casos en la familia, coméntalo en la cita; te explicamos las señales en [daltonismo en Tijuana: cómo se detecta y qué opciones hay](/blog/daltonismo-como-se-detecta-tijuana/).
+
 Puedes ver el detalle completo del servicio en [Examen de la vista para niños en Tijuana](/tijuana/examen-ninos).
 
 ## ¿Y si sí necesita lentes?

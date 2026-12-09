@@ -21,6 +21,7 @@ Fotos de los últimos 3 posts: `jarmar-eyewear-coleccion.jpg`, `optica-jarmar-ti
 | 9 | 2026-12-02 | General | /blog/hipermetropia-que-es-sintomas-lentes/ | hipermetropía | hipermetropía síntomas, hipermetropía en niños, lentes para hipermetropía | consulta-visual-jarmar.jpg |
 | 10 | 2026-12-04 | Tijuana | /blog/vision-doble-tijuana-senales-de-alarma/ | visión doble | diplopía, visión doble en un ojo, visión doble repentina | examen-vista-jarmar-tijuana.jpg |
 | 11 | 2026-12-07 | Chiapas | /blog/conjuntivitis-ojo-rojo-tuxtla/ | conjuntivitis | ojo rojo, conjuntivitis viral, conjuntivitis alérgica | atencion-opticas-jarmar.jpg |
+| 12 | 2026-12-09 | Tijuana | /blog/daltonismo-como-se-detecta-tijuana/ | daltonismo | prueba de daltonismo, test de Ishihara, lentes para daltónicos | jarmar-eyewear-coleccion.jpg |
 
 Nota (#4): tocaba Tijuana, pero el tema del backlog "cuidar y limpiar lentes de contacto blandos" aplica igual en las dos ciudades, así que se publicó como **General** (enlaza a ambas). El siguiente post de ciudad sigue siendo de **Tijuana**.
 
@@ -37,3 +38,5 @@ Nota (#9): General tras el Chiapas #8 (no había General desde el #4). El siguie
 Nota (#10): Tijuana tras el General #9 (alternancia: el último de ciudad fue Chiapas #8). El siguiente toca **Chiapas**.
 
 Nota (#11): Chiapas tras el Tijuana #10. El siguiente toca **Tijuana** (o un **General**: el último fue el #9).
+
+Nota (#12): Tijuana tras el Chiapas #11. Tema del backlog (daltonismo); no existía post del tema. Toca **Chiapas** (o un **General**: el último fue el #9).

@@ -27,7 +27,7 @@ Las fuentes de salud más consultadas, como [Mayo Clinic](https://www.mayoclinic
 - Necesidad de más luz para leer.
 - Visión doble en un solo ojo.
 
-Ninguna de estas señales confirma por sí sola que tengas cataratas. Es información general y no sustituye una revisión.
+Ninguna de estas señales confirma por sí sola que tengas cataratas. Es información general y no sustituye una revisión. Si lo que notas es sobre todo que confundes colores desde siempre, puede tratarse de otra cosa; lo explicamos en [daltonismo en Tijuana: cómo se detecta](/blog/daltonismo-como-se-detecta-tijuana/).
 
 ## ¿Puede ser otra cosa y no cataratas?
 
