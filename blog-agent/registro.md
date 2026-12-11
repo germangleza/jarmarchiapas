@@ -22,6 +22,7 @@ Fotos de los últimos 3 posts: `jarmar-eyewear-coleccion.jpg`, `optica-jarmar-ti
 | 10 | 2026-12-04 | Tijuana | /blog/vision-doble-tijuana-senales-de-alarma/ | visión doble | diplopía, visión doble en un ojo, visión doble repentina | examen-vista-jarmar-tijuana.jpg |
 | 11 | 2026-12-07 | Chiapas | /blog/conjuntivitis-ojo-rojo-tuxtla/ | conjuntivitis | ojo rojo, conjuntivitis viral, conjuntivitis alérgica | atencion-opticas-jarmar.jpg |
 | 12 | 2026-12-09 | Tijuana | /blog/daltonismo-como-se-detecta-tijuana/ | daltonismo | prueba de daltonismo, test de Ishihara, lentes para daltónicos | jarmar-eyewear-coleccion.jpg |
+| 13 | 2026-12-11 | Chiapas | /blog/orzuelo-y-chalazion-tuxtla/ | orzuelo y chalazión | orzuelo, chalazión, bolita en el párpado | consulta-visual-jarmar.jpg |
 
 Nota (#4): tocaba Tijuana, pero el tema del backlog "cuidar y limpiar lentes de contacto blandos" aplica igual en las dos ciudades, así que se publicó como **General** (enlaza a ambas). El siguiente post de ciudad sigue siendo de **Tijuana**.
 
@@ -40,3 +41,5 @@ Nota (#10): Tijuana tras el General #9 (alternancia: el último de ciudad fue Ch
 Nota (#11): Chiapas tras el Tijuana #10. El siguiente toca **Tijuana** (o un **General**: el último fue el #9).
 
 Nota (#12): Tijuana tras el Chiapas #11. Tema del backlog (daltonismo); no existía post del tema. Toca **Chiapas** (o un **General**: el último fue el #9).
+
+Nota (#13): Chiapas tras el Tijuana #12. Tema del backlog (orzuelo y chalazión); no existía post del tema. Toca **Tijuana** (o un **General**: el último fue el #9).

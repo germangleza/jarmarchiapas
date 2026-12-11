@@ -44,6 +44,7 @@ Sí. Cuando miras una pantalla parpadeas menos, y el parpadeo es lo que reparte 
 - **Cirugía ocular previa**, que a veces deja la superficie más sensible.
 - **Una conjuntivitis o una alergia**, que también dan ojo rojo y ardor pero se manejan distinto; te explicamos cómo diferenciarlas en [conjuntivitis y ojo rojo en Tuxtla](/blog/conjuntivitis-ojo-rojo-tuxtla/).
 - **Una carnosidad en el ojo**, como el pterigión, que puede irritar la superficie; te explicamos qué es en [pterigión en Tuxtla: carnosidad en el ojo y cuándo revisarte](/blog/pterigion-carnosidad-en-el-ojo-tuxtla/).
+- **Glándulas del párpado tapadas o inflamadas**, que también pueden causar bultos como el orzuelo o el chalazión; te explicamos cómo distinguirlos en [orzuelo y chalazión en Tuxtla](/blog/orzuelo-y-chalazion-tuxtla/).
 
 ## ¿Qué puedes hacer en casa?
 
