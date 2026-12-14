@@ -2,6 +2,7 @@
 title: "Me diagnosticaron queratocono, ¿ahora qué? Guía de los siguientes pasos"
 description: "Acabas de salir del consultorio con un diagnóstico de queratocono. Respira: se puede vivir muy bien con él. Esta guía explica los dos frentes del tratamiento, qué hacer esta semana y dónde encontrar especialistas en adaptación de lentes esclerales en México."
 pubDate: 2026-07-30
+updatedDate: 2026-12-14
 author: "Ópticas Jarmar"
 tags: ["me diagnosticaron queratocono", "queratocono qué hacer", "tratamiento queratocono", "lentes esclerales", "especialista en queratocono", "crosslinking", "topografía corneal"]
 draft: false
@@ -25,6 +26,8 @@ Lo que **no** significa:
 - **No es tu culpa.** Tiene componente genético; lo único que sí ayuda es dejar de frotarte los ojos.
 - **No hay que resolver todo hoy.** Es una condición que se maneja por etapas, con calma y con el equipo correcto.
 
+Si en estos días escuchaste versiones que te asustaron, aquí aclaramos [si el queratocono se cura y otros mitos comunes](/blog/el-queratocono-se-cura-mitos-y-realidades/).
+
 ## El tratamiento tiene dos frentes (y esto es lo más importante que leerás hoy)
 
 Aquí está la clave que muchos pacientes tardan meses en entender, y que te ahorra confusión desde el día uno. El manejo del queratocono son **dos objetivos distintos que se complementan**:
@@ -42,6 +45,8 @@ Aquí es donde entramos nosotros. Frenar el queratocono **no corrige la visión 
 El resultado, en la mayoría de los casos, es una visión notablemente superior a la que se logra con anteojos o lentes blandos. Como nos dijo Bladimir, paciente de Tijuana: *"No podía ver nada bien con mis lentes anteriores. Solo lo pude lograr con el lente escleral de Ópticas Jarmar."*
 
 **Ambos frentes conviven:** el crosslinking estabiliza, los esclerales te devuelven visión funcional. No es uno o el otro.
+
+Los lentes esclerales también se usan cuando la córnea se deformó después de una cirugía láser; lo explicamos en [ectasia después de LASIK y lentes esclerales](/blog/ectasia-despues-de-lasik-lentes-esclerales-tijuana/).
 
 ## Tu plan para las próximas semanas
 
@@ -69,18 +74,18 @@ Elegir dónde adaptarte importa tanto como decidir hacerlo. Una adaptación de e
 
 ¿Quieres saber exactamente cómo es el proceso? Lee la [guía completa de lentes esclerales para queratocono](/blog/lentes-esclerales-para-queratocono/) o revisa [quién es candidato](/blog/quien-es-candidato-lentes-esclerales/).
 
-## Preguntas que seguro traes en la cabeza
+## Preguntas frecuentes
 
-**¿Tengo que decidir ya?**
+### ¿Tengo que decidir ya?
 El único paso urgente es descartar progresión activa con tu oftalmólogo. La adaptación de lentes puedes agendarla con calma — aunque mientras antes veas bien, antes recuperas tu vida normal.
 
-**¿Puedo seguir usando mis lentes actuales mientras tanto?**
+### ¿Puedo seguir usando mis lentes actuales mientras tanto?
 Sí, no dañan tu córnea por sí mismos; simplemente llegará un punto en que no te den buena visión. Úsalos mientras concretas tu adaptación.
 
-**¿Y si mi oftalmólogo no me habló de lentes esclerales?**
+### ¿Y si mi oftalmólogo no me habló de lentes esclerales?
 Es común: su enfoque es médico-quirúrgico (frenar la enfermedad). La rehabilitación visual con esclerales es una especialidad de contactología — de hecho, muchos oftalmólogos nos refieren a sus pacientes justamente para esta etapa.
 
-**¿El queratocono afecta a mis hijos?**
+### ¿El queratocono afecta a mis hijos?
 Tiene componente hereditario. Vale la pena revisarlos con topografía, sobre todo en la adolescencia. Aquí te decimos [qué señales observar en adolescentes](/blog/queratocono-en-adolescentes-senales-tempranas/).
 
 ## El siguiente paso es una conversación
