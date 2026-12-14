@@ -15,6 +15,9 @@ Cadencia: **3 posts por semana** (lunes, miércoles y viernes).
 1. Lee `blog-agent/registro.md` (lo publicado por el agente) y `blog-agent/archivo/` (campañas anteriores).
 2. **Alterna ciudades:** si el último post del registro fue de Tijuana, hoy toca **Chiapas**, y viceversa. Cada ~4
    posts, uno puede ser **general/nacional** (lentes esclerales, queratocono, salud visual) que enlace a ambas ciudades.
+   **Regla firme (revisión semanal 2026-12-14):** si en el registro ya van **4 posts de ciudad seguidos** desde el
+   último General, el siguiente post **es General** (primer tema pendiente de la sección General del backlog que no
+   canibalice). Después del General se retoma la alternancia de ciudades donde quedó.
 3. Toma el primer tema pendiente (`- [ ]`) de `blog-agent/backlog.md` para esa ciudad, o reemplázalo si tu
    investigación encuentra una oportunidad mejor (anótalo en el registro).
 4. **Sin gemelos por ciudad.** El blog ya tiene muchos pares Tuxtla/Tijuana del mismo tema (astigmatismo, ojo seco,
@@ -72,6 +75,12 @@ Dentro del texto (además de las tarjetas automáticas):
   frontmatter: en el primer tercio del post y otra vez en el cierre. En un post `general`, la de **ambas** ciudades.
 - El hub de la ciudad (`/tuxtla/` o `/tijuana/`).
 - 2 o más posts relacionados del blog (`/blog/<slug>/`).
+
+**A quién enlazar al editar posts existentes (Paso 7 del manual) — revisión semanal 2026-12-14:** antes de elegir los
+1 o 2 posts existentes que enlazarán al nuevo, corre `node blog-agent/metricas.mjs` y mira "Posts sin enlaces desde
+otros posts" y la columna `Enlaces que recibe`. Entre los posts del mismo tema o servicio, prefiere (a) **enlazar desde
+el post nuevo hacia un post con 0–1 enlaces recibidos**, y (b) editar como origen un post con muchos enlaces
+recibidos. No fuerces el enlace si no hay relación de tema: es mejor un enlace natural que uno de relleno.
 
 Texto del enlace: servicio + ciudad ("lentes progresivos en Tuxtla"), no "clic aquí". Solo rutas que existan (revisa
 `src/pages/` y `src/content/blog/`). URLs absolutas siempre con `https://www.jarmar.com` (con www).

@@ -2,6 +2,7 @@
 title: "Lentes esclerales para queratocono: guía completa"
 description: "Todo lo que necesitas saber sobre los lentes esclerales para queratocono: qué son, cómo mejoran la visión, quién puede usarlos y cómo es el proceso de adaptación."
 pubDate: 2026-07-18
+updatedDate: 2026-12-14
 author: "Ópticas Jarmar"
 tags: ["lentes esclerales", "queratocono", "lentes para queratocono", "lentes de contacto para queratocono", "beneficios de los lentes esclerales", "queratocono avanzado"]
 draft: false
@@ -142,31 +143,32 @@ Se programan revisiones periódicas para verificar la salud corneal, el ajuste d
 
 Lee la guía completa sobre [cómo poner, quitar y limpiar los lentes esclerales](/blog/como-poner-quitar-limpiar-lentes-esclerales/).
 
+Si vives en el sureste o en Baja California, te contamos cómo es este proceso en cada sucursal: [lentes esclerales para queratocono en Tuxtla Gutiérrez](/blog/queratocono-chiapas-lentes-esclerales-tuxtla/) y [tu primera consulta con un especialista en queratocono en Tijuana](/blog/especialista-queratocono-tijuana/).
+
 ---
 
-## 9. Preguntas frecuentes
+## Preguntas frecuentes
 
-**¿Cuánto cuestan los lentes esclerales?**
+### ¿Cuánto cuestan los lentes esclerales?
 El precio depende de varios factores: la complejidad del caso, el número de consultas de adaptación necesarias, el diseño del lente y los estudios previos. Lee nuestra guía sobre [el precio de los lentes esclerales en México](/blog/precio-lentes-esclerales-mexico/) para entender qué factores influyen.
 
-**¿Cuánto duran?**
+### ¿Cuánto duran?
 Con manejo correcto, entre 1 y 3 años. Su durabilidad depende en gran medida del cuidado diario.
 
-**¿Hay que usarlos todos los días?**
+### ¿Hay que usarlos todos los días?
 No es obligatorio, pero sí recomendable para los pacientes cuya visión sin el lente está muy reducida. Muchos usuarios los usan diariamente durante todas sus horas activas.
 
-**¿Los lentes esclerales se pueden usar con queratocono en los dos ojos?**
+### ¿Los lentes esclerales se pueden usar con queratocono en los dos ojos?
 Sí. Es frecuente adaptar un lente para cada ojo, con medidas diferentes ya que el queratocono rara vez es simétrico.
 
-**¿Son mejores los lentes esclerales que los rígidos o los híbridos?**
+### ¿Son mejores los lentes esclerales que los rígidos o los híbridos?
 Depende del caso. Lee nuestra comparación detallada: [lentes esclerales vs. rígidos e híbridos para queratocono](/blog/lentes-esclerales-vs-rigidos-hibridos-queratocono/).
 
-**¿Cómo sé si tengo queratocono?**
+### ¿Cómo sé si tengo queratocono?
 El queratocono tiene señales características que muchas personas atribuyen a problemas de graduación comunes. Conoce los [síntomas del queratocono](/blog/sintomas-queratocono/) y cuándo acudir a una valoración.
 
----
 
-## 10. Agenda tu valoración
+## 9. Agenda tu valoración
 
 Si tienes queratocono diagnosticado, ves borroso con tus lentes actuales, o sospechas que algo más está ocurriendo con tu visión, el primer paso es una evaluación con topografía corneal.
 
