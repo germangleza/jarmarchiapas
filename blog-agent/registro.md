@@ -23,6 +23,7 @@ Fotos de los últimos 3 posts: `jarmar-eyewear-coleccion.jpg`, `optica-jarmar-ti
 | 11 | 2026-12-07 | Chiapas | /blog/conjuntivitis-ojo-rojo-tuxtla/ | conjuntivitis | ojo rojo, conjuntivitis viral, conjuntivitis alérgica | atencion-opticas-jarmar.jpg |
 | 12 | 2026-12-09 | Tijuana | /blog/daltonismo-como-se-detecta-tijuana/ | daltonismo | prueba de daltonismo, test de Ishihara, lentes para daltónicos | jarmar-eyewear-coleccion.jpg |
 | 13 | 2026-12-11 | Chiapas | /blog/orzuelo-y-chalazion-tuxtla/ | orzuelo y chalazión | orzuelo, chalazión, bolita en el párpado | consulta-visual-jarmar.jpg |
+| 14 | 2026-12-14 | Tijuana | /blog/salud-visual-despues-de-los-60-tijuana/ | examen de la vista para adultos mayores | salud visual después de los 60, revisión anual de la vista, vista en la tercera edad | examen-vista-jarmar-tijuana.jpg |
 
 Nota (#4): tocaba Tijuana, pero el tema del backlog "cuidar y limpiar lentes de contacto blandos" aplica igual en las dos ciudades, así que se publicó como **General** (enlaza a ambas). El siguiente post de ciudad sigue siendo de **Tijuana**.
 
@@ -43,3 +44,5 @@ Nota (#11): Chiapas tras el Tijuana #10. El siguiente toca **Tijuana** (o un **G
 Nota (#12): Tijuana tras el Chiapas #11. Tema del backlog (daltonismo); no existía post del tema. Toca **Chiapas** (o un **General**: el último fue el #9).
 
 Nota (#13): Chiapas tras el Tijuana #12. Tema del backlog (orzuelo y chalazión); no existía post del tema. Toca **Tijuana** (o un **General**: el último fue el #9).
+
+Nota (#14): Tijuana tras el Chiapas #13. Tema del backlog (salud visual después de los 60); keyword "examen de la vista para adultos mayores" para no competir con `cada-cuanto-hacer-examen-de-la-vista` (frecuencia por perfil). Toca **Chiapas** (o un **General**: el último fue el #9).

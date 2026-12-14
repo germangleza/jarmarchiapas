@@ -67,7 +67,7 @@ Un [examen completo](/blog/que-incluye-un-examen-de-la-vista/) no es solo actual
 
 ## Adultos mayores de 40 años
 
-A partir de los 40 comienzan a aparecer los primeros signos de [presbicia](/blog/presbicia-o-vista-cansada/) — la pérdida gradual de la capacidad de enfocar de cerca — y aumenta el riesgo de otras condiciones como cataratas, glaucoma y degeneración macular.
+A partir de los 40 comienzan a aparecer los primeros signos de [presbicia](/blog/presbicia-o-vista-cansada/) — la pérdida gradual de la capacidad de enfocar de cerca — y aumenta el riesgo de otras condiciones como cataratas, glaucoma y degeneración macular. Después de los 60 la revisión cubre todavía más puntos; los detallamos en [qué revisar en un examen de la vista para adultos mayores](/blog/salud-visual-despues-de-los-60-tijuana/).
 
 **La recomendación general es una revisión anual**, aunque la frecuencia exacta puede variar:
 
