@@ -30,7 +30,7 @@ Tijuana. Si un tema nuevo ya existe para la otra ciudad, no se agrega aquí.
 - [x] Moscas volantes en la vista en Tijuana: cuándo es normal y cuándo urgente (derivación)
 - [x] Visión doble en Tijuana: señales de alarma y a quién acudir (derivación)
 - [x] Daltonismo: cómo se detecta y qué opciones hay (ángulo Tijuana)
-- [ ] Salud visual después de los 60 en Tijuana: qué revisar cada año
+- [x] Salud visual después de los 60 en Tijuana: qué revisar cada año
 - [ ] Lentes de contacto de color: riesgos de comprarlos sin adaptación (ángulo Tijuana)
 - [ ] Cómo leer tu receta de lentes (esfera, cilindro, eje, adición) — ángulo Tijuana / pacientes de EE.UU.
 - [ ] Jarmar en tu Empresa en Tijuana: óptica móvil para maquiladoras y oficinas (solo si hay datos verificables)

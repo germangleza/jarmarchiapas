@@ -56,7 +56,7 @@ Busca atención médica pronto si notas pérdida de visión repentina, dolor de 
 
 ## ¿Cada cuánto conviene revisarme?
 
-Si tienes más de 40 años, diabetes o antecedentes familiares de problemas oculares, conviene una revisión periódica. Te explicamos la frecuencia en [¿Cada cuánto debes hacerte un examen de la vista?](/blog/cada-cuanto-hacer-examen-de-la-vista/) y, si vives con diabetes, en [vista y diabetes](/blog/diabetes-y-vista-examen-tuxtla/). Si ya notas vista cansada de cerca, también te puede servir [presbicia o vista cansada](/blog/presbicia-o-vista-cansada/).
+Si tienes más de 40 años, diabetes o antecedentes familiares de problemas oculares, conviene una revisión periódica. Te explicamos la frecuencia en [¿Cada cuánto debes hacerte un examen de la vista?](/blog/cada-cuanto-hacer-examen-de-la-vista/) y, si vives con diabetes, en [vista y diabetes](/blog/diabetes-y-vista-examen-tuxtla/). Si ya notas vista cansada de cerca, también te puede servir [presbicia o vista cansada](/blog/presbicia-o-vista-cansada/). Y si ya pasaste los 60, revisa qué conviene incluir en tu [examen de la vista para adultos mayores en Tijuana](/blog/salud-visual-despues-de-los-60-tijuana/).
 
 ## Tu revisión en Ópticas Jarmar Tijuana
 
