@@ -100,6 +100,8 @@ Existen lentes de contacto multifocales que replican el concepto de los progresi
 
 ---
 
+Para decidir qué formato probar en tu próxima consulta, compara los [lentes de contacto multifocales y los progresivos](/blog/lentes-de-contacto-multifocales-vs-progresivos/) según las tareas que haces a diario.
+
 ## ¿Progresivos o bifocales? La pregunta más frecuente
 
 La mayoría de los ópticos hoy recomiendan **lentes progresivos** como primera opción, por una razón sencilla: la vida cotidiana no solo exige ver de lejos y de cerca. La pantalla del ordenador, el salpicadero del coche, la cara del interlocutor al otro lado de la mesa — todo ocurre en distancias intermedias que los bifocales no cubren.

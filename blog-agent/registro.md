@@ -24,6 +24,7 @@ Fotos de los últimos 3 posts: `jarmar-eyewear-coleccion.jpg`, `optica-jarmar-ti
 | 12 | 2026-12-09 | Tijuana | /blog/daltonismo-como-se-detecta-tijuana/ | daltonismo | prueba de daltonismo, test de Ishihara, lentes para daltónicos | jarmar-eyewear-coleccion.jpg |
 | 13 | 2026-12-11 | Chiapas | /blog/orzuelo-y-chalazion-tuxtla/ | orzuelo y chalazión | orzuelo, chalazión, bolita en el párpado | consulta-visual-jarmar.jpg |
 | 14 | 2026-12-14 | Tijuana | /blog/salud-visual-despues-de-los-60-tijuana/ | examen de la vista para adultos mayores | salud visual después de los 60, revisión anual de la vista, vista en la tercera edad | examen-vista-jarmar-tijuana.jpg |
+| 15 | 2026-12-16 | General | /blog/lentes-de-contacto-multifocales-vs-progresivos/ | lentes de contacto multifocales vs progresivos | contactos multifocales para presbicia, anteojos progresivos, vista cansada | opt-jorge-aranda-tello-jarmar.jpeg |
 
 Nota (#4): tocaba Tijuana, pero el tema del backlog "cuidar y limpiar lentes de contacto blandos" aplica igual en las dos ciudades, así que se publicó como **General** (enlaza a ambas). El siguiente post de ciudad sigue siendo de **Tijuana**.
 
@@ -46,3 +47,5 @@ Nota (#12): Tijuana tras el Chiapas #11. Tema del backlog (daltonismo); no exist
 Nota (#13): Chiapas tras el Tijuana #12. Tema del backlog (orzuelo y chalazión); no existía post del tema. Toca **Tijuana** (o un **General**: el último fue el #9).
 
 Nota (#14): Tijuana tras el Chiapas #13. Tema del backlog (salud visual después de los 60); keyword "examen de la vista para adultos mayores" para no competir con `cada-cuanto-hacer-examen-de-la-vista` (frecuencia por perfil). Toca **Chiapas** (o un **General**: el último fue el #9).
+
+Nota (#15): General después de cinco posts de ciudad; la alternancia local se retoma con Chiapas.

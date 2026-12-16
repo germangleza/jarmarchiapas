@@ -26,6 +26,8 @@ Los más comunes son los **lentes blandos**, y se distinguen por la graduación 
 
 Existen también **lentes rígidos y esclerales**, que se usan en casos específicos como la córnea irregular. Si es tu caso, lee [qué son los lentes esclerales y para quién son](/blog/lentes-esclerales-que-son-y-para-quien-son/).
 
+Para decidir qué formato probar en tu próxima consulta, compara los [lentes de contacto multifocales y los progresivos](/blog/lentes-de-contacto-multifocales-vs-progresivos/) según las tareas que haces a diario.
+
 ## ¿Cuál me conviene: diarios o mensuales?
 
 Depende de cada paciente. Algunas ideas generales:
