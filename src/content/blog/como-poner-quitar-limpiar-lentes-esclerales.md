@@ -1,6 +1,6 @@
 ---
 title: "Cómo poner, quitar y limpiar tus lentes esclerales"
-description: "Guía paso a paso para colocar, retirar y limpiar correctamente los lentes esclerales. Qué soluciones usar, cómo evitar burbujas y qué hacer si el lente se empaña."
+description: "Guía para colocar y limpiar tus lentes esclerales, evitar burbujas y saber cuándo consultar a tu especialista sobre el retiro o ante molestias."
 pubDate: 2026-07-18
 author: "Ópticas Jarmar"
 tags: ["cómo poner lentes esclerales", "cómo quitar lentes esclerales", "limpieza de lentes esclerales", "cuidado de lentes esclerales", "solución para lentes esclerales", "lentes esclerales empañados", "cuántas horas usar lentes esclerales"]
@@ -11,7 +11,7 @@ servicios: ["lentes-esclerales"]
 
 La primera vez que un paciente ve el tamaño de un lente escleral, la reacción más común es de incredulidad: *¿eso va a entrar en mi ojo?*
 
-La respuesta es sí — y con la técnica correcta, el proceso se vuelve rápido y natural. La curva de aprendizaje existe, pero la mayoría de los usuarios la supera en una o dos semanas de práctica. Esta guía te lleva paso a paso por la colocación, el retiro y el cuidado diario.
+La respuesta es sí — y con la técnica correcta, el proceso se vuelve rápido y natural. La curva de aprendizaje existe, pero la mayoría de los usuarios la supera en una o dos semanas de práctica. Esta guía cubre la colocación y el cuidado diario, y te indica cuándo pedir ayuda para el retiro.
 
 Si todavía no conoces qué son los lentes esclerales y por qué se usan en el [queratocono](/tijuana/queratocono), te recomendamos empezar por la [guía completa de lentes esclerales](/blog/lentes-esclerales-para-queratocono/).
 
@@ -24,7 +24,7 @@ Antes de cada sesión de colocación, asegúrate de tener a la mano:
 - **Tus lentes esclerales** en sus estuches con solución de conservación
 - **Solución salina estéril** para rellenar el lente (preferiblemente sin conservantes)
 - **Solución limpiadora para lentes rígidos** (la que te indicó tu especialista)
-- **Ventosa de silicona** para el retiro (la que entregaron con los lentes)
+- **Accesorios de retiro** que te indicó tu especialista, si corresponde
 - **Espejo con aumento** a altura de encimera, para no tener que inclinar la cabeza
 - Buena iluminación
 - Una superficie limpia donde apoyar los estuches
@@ -80,19 +80,7 @@ Si ves borroso inmediatamente: hay una burbuja. Retira el lente, rellénalo de n
 
 ## 5. Cómo retirarlo
 
-Para retirar un lente escleral siempre se usa la **ventosa de silicona** — no se retiran con los dedos como los lentes blandos pequeños.
-
-1. Lávate las manos
-2. Mira hacia adelante o ligeramente hacia abajo
-3. Abre el ojo con una mano (índice en párpado superior, dedo del medio en inferior)
-4. Con la mano dominante, acerca la ventosa húmeda al centro del lente
-5. Toca suavemente el lente con la ventosa — debe adherirse
-6. Tira suavemente hacia fuera. El lente se desprenderá con un pequeño ruido de succión
-7. Coloca el lente en su estuche con solución de conservación
-
-**Si la ventosa no se adhiere**: humedécela un poco más o limpiarla con solución salina. La ventosa seca no crea succión.
-
-**Si el lente parece "pegado"**: Es normal sentir resistencia. No jales con fuerza. Parpadea varias veces para remover la cámara de líquido y vuelve a intentarlo.
+Sigue la técnica de retiro que te enseñó el equipo que adaptó tus lentes. Si no recuerdas los pasos o no logras retirar el lente, no lo fuerces: contacta a tu especialista para que te oriente.
 
 ---
 
@@ -154,8 +142,8 @@ El lente escleral normalmente *mejora* la sequedad ocular, pero en casos muy sev
 
 Hay situaciones en que debes retirar el lente y contactar a tu especialista antes de volver a usarlo:
 
-- **Dolor o ardor intenso** que no cede al retirar el lente
-- **Ojo rojo** que no mejora después de un período razonable sin el lente
+- **Dolor o ardor**
+- **Ojo rojo o irritación**
 - **Visión que no mejora** o que ha cambiado notablemente
 - **Secreción ocular** (legañas, pus) — puede indicar infección
 - **Lente roto o con grietas**: No uses un lente dañado
@@ -167,8 +155,7 @@ Hay situaciones en que debes retirar el lente y contactar a tu especialista ante
 
 Llama a tu óptica o consulta sin esperar si:
 
-- Tienes dolor que no cede
-- El ojo rojo no mejora en 24 horas después de suspender el uso
+- Tienes dolor, ojo rojo o irritación. Suspende el uso y consulta de inmediato, sin esperar a que se pase. [Orientación de la FDA sobre lentes de contacto](https://www.fda.gov/medical-devices/contact-lenses/contact-lens-solutions-and-products).
 - Ves flashes de luz o pérdida repentina de visión (síntomas que requieren atención urgente)
 - El lente parece no ajustar bien — visión inestable o incomodidad que antes no tenías
 - Tu visión con el lente ha cambiado comparado con cuando recién lo adaptaste
@@ -180,7 +167,7 @@ No postergues la consulta por molestias que parecen menores. En el queratocono, 
 ## Preguntas frecuentes sobre el cuidado
 
 **¿Cuántas horas al día puedo usar los lentes esclerales?**
-La mayoría de los pacientes puede usar los lentes entre 8 y 16 horas diarias. El tiempo máximo varía según el material del lente, la salud corneal y las indicaciones del especialista. Si el ojo empieza a enrojecerse o a sentirse incómodo, es señal de que es hora de retirar el lente.
+La mayoría de los pacientes puede usar los lentes entre 8 y 16 horas diarias. El tiempo máximo varía según el material del lente, la salud corneal y las indicaciones del especialista. Si el ojo se enrojece o se irrita, suspende el uso y consulta a tu especialista de inmediato.
 
 **¿Puedo dormir con los lentes puestos?**
 No, salvo que el especialista lo indique específicamente. Los lentes esclerales no están diseñados para uso nocturno continuo; durante el sueño la oxigenación corneal es menor y el riesgo de problemas aumenta.
@@ -213,4 +200,4 @@ En Ópticas Jarmar estamos disponibles para resolver cualquier pregunta sobre el
 
 ---
 
-*Contenido elaborado y revisado por el equipo de Ópticas Jarmar. Clínica Óptica Boutique desde 1966.*
+*Ópticas Jarmar. Clínica Óptica Boutique desde 1966.*
