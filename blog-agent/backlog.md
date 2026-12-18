@@ -16,7 +16,7 @@ Tijuana. Si un tema nuevo ya existe para la otra ciudad, no se agrega aquí.
 - [x] Estrabismo y ojo desviado en niños: señales para revisar en Tuxtla
 - [x] Conjuntivitis y ojo rojo en Tuxtla: cuándo acudir y qué no hacer (derivación)
 - [x] Orzuelo y chalazión: qué son y cuándo revisarlos en Tuxtla
-- [ ] Cada cuánto cambiar tus lentes graduados en Tuxtla (micas rayadas, graduación vieja)
+- [x] Cada cuánto cambiar tus lentes graduados en Tuxtla (micas rayadas, graduación vieja)
 - [ ] Óptica en Plaza Crystal, Tuxtla (enlazar `/tuxtla/plaza-crystal/`; solo datos verificables del sitio)
 - [ ] Óptica en Col. Arboledas / Plaza Cedros, Tuxtla (enlazar `/tuxtla/arboledas/`; solo datos verificables del sitio)
 - [ ] Embarazo y cambios en la vista: cuándo revisarte en Tuxtla
