@@ -2,6 +2,7 @@
 title: "¿Buscas una óptica en Tuxtla? Guía para comprar tus lentes sin equivocarte"
 description: "Cómo elegir una óptica en Tuxtla Gutiérrez para comprar tus lentes graduados: los errores más comunes, qué preguntar antes de pagar y qué encuentras en Ópticas Jarmar, la óptica con más tradición de Chiapas."
 pubDate: 2026-08-21
+updatedDate: 2026-12-20
 author: "Equipo Ópticas Jarmar"
 tags: ["óptica en Tuxtla", "óptica Tuxtla Gutiérrez", "dónde comprar lentes en Tuxtla", "lentes graduados Tuxtla", "armazones Tuxtla", "Jarmar Eyewear", "Plaza Crystal"]
 draft: false
@@ -22,7 +23,7 @@ Unos lentes son tan buenos como la receta con la que se fabrican. Si la medició
 El armazón que se le ve increíble a alguien más puede no funcionar para tu rostro, tu puente nasal o —importante y poco conocido— tu graduación: las graduaciones altas necesitan armazones de cierto tamaño y forma para que el lente no quede grueso ni distorsione. Aquí ayuda la asesoría, no el espejo solo: [cómo elegir armazones según tu rostro](/blog/como-elegir-armazones-segun-tu-rostro/).
 
 **3. No preguntar por el tipo de mica.**
-"Lentes graduados" puede significar muchas cosas: monofocales, progresivos, con filtro de [luz azul](/tuxtla/lentes-luz-azul), fotocromáticos, con antirreflejante… La óptica debe explicarte qué necesitas según tu graduación y tu estilo de vida — no venderte el paquete del mes.
+"Lentes graduados" puede significar muchas cosas: monofocales, progresivos, con filtro de [luz azul](/tuxtla/lentes-luz-azul), [fotocromáticos](/blog/lentes-fotocromaticos-tuxtla/), con antirreflejante… La óptica debe explicarte qué necesitas según tu graduación y tu estilo de vida — no venderte el paquete del mes.
 
 **4. Decidir solo por precio.**
 Lo barato puede salir caro cuando la graduación viene mal tomada o la mica no es la adecuada. Y lo caro no garantiza nada si nadie evaluó tu caso. El criterio correcto no es el precio: es quién te examinó y cómo.
