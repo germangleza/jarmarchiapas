@@ -31,7 +31,7 @@ Tijuana. Si un tema nuevo ya existe para la otra ciudad, no se agrega aquí.
 - [x] Visión doble en Tijuana: señales de alarma y a quién acudir (derivación)
 - [x] Daltonismo: cómo se detecta y qué opciones hay (ángulo Tijuana)
 - [x] Salud visual después de los 60 en Tijuana: qué revisar cada año
-- [ ] Lentes de contacto de color: riesgos de comprarlos sin adaptación (ángulo Tijuana)
+- [x] Lentes de contacto de color: riesgos de comprarlos sin adaptación (ángulo Tijuana)
 - [ ] Cómo leer tu receta de lentes (esfera, cilindro, eje, adición) — ángulo Tijuana / pacientes de EE.UU.
 - [ ] Jarmar en tu Empresa en Tijuana: óptica móvil para maquiladoras y oficinas (solo si hay datos verificables)
 

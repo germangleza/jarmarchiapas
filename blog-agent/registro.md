@@ -26,6 +26,7 @@ Fotos de los últimos 3 posts: `jarmar-eyewear-coleccion.jpg`, `optica-jarmar-ti
 | 14 | 2026-12-14 | Tijuana | /blog/salud-visual-despues-de-los-60-tijuana/ | examen de la vista para adultos mayores | salud visual después de los 60, revisión anual de la vista, vista en la tercera edad | examen-vista-jarmar-tijuana.jpg |
 | 15 | 2026-12-16 | General | /blog/lentes-de-contacto-multifocales-vs-progresivos/ | lentes de contacto multifocales vs progresivos | contactos multifocales para presbicia, anteojos progresivos, vista cansada | opt-jorge-aranda-tello-jarmar.jpeg |
 | 16 | 2026-12-18 | Chiapas | /blog/cuando-cambiar-lentes-graduados-tuxtla/ | cuándo cambiar tus lentes graduados | micas rayadas, cambiar graduación, conservar armazón | sucursal-jarmar-arboledas.jpg |
+| 17 | 2026-12-21 | Tijuana | /blog/lentes-de-contacto-de-color-tijuana/ | lentes de contacto de color | pupilentes de color, lentes de color sin graduación, adaptación de pupilentes en Zona Río | optica-jarmar-tijuana-zona-rio.jpg |
 
 Nota (#4): tocaba Tijuana, pero el tema del backlog "cuidar y limpiar lentes de contacto blandos" aplica igual en las dos ciudades, así que se publicó como **General** (enlaza a ambas). El siguiente post de ciudad sigue siendo de **Tijuana**.
 
@@ -52,3 +53,5 @@ Nota (#14): Tijuana tras el Chiapas #13. Tema del backlog (salud visual después
 Nota (#15): General después de cinco posts de ciudad; la alternancia local se retoma con Chiapas.
 
 Nota (#16): Chiapas tras el General #15; siguiente ciudad: Tijuana.
+
+Nota (#17): Tijuana tras Chiapas #16. Guía de decisión antes de comprar pupilentes, no otra guía general de adaptación. Siguiente ciudad: Chiapas.
