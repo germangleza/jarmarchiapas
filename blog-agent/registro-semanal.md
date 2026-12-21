@@ -5,6 +5,61 @@ Las hipótesis se arrastran hasta confirmarse o descartarse.
 
 ---
 
+## Semana del 2026-12-14 al 2026-12-20
+
+**Publicado:** 3 de 3 (Tijuana 1 · General 1 · Tuxtla 1). #14 [examen visual después de los 60](/blog/salud-visual-despues-de-los-60-tijuana/), #15 [contactos multifocales vs. progresivos](/blog/lentes-de-contacto-multifocales-vs-progresivos/), #16 [cuándo cambiar lentes graduados](/blog/cuando-cambiar-lentes-graduados-tuxtla/). Sin huecos ni saltos anotados. «Verificar deploy» aprobó en los PR #39, #41 y #43. El [PR #42](https://github.com/germangleza/jarmarchiapas/pull/42) fue una corrección de seguridad de la guía de cuidado de esclerales, con despliegue verificado: no cuenta como post nuevo ni como mejora SEO. No incorpora instrucciones nuevas de retiro.
+
+**Datos de Search Console:** sin datos de Search Console; no hay hoja configurada. No se pueden evaluar impresiones, clics, CTR, posición ni resultados de AI Overviews/AI Mode.
+
+**Auditoría GEO:** muestra de resultados web del 20 de diciembre, no de respuestas generadas por IA; no mide posiciones de Google ni indexación. El dominio apareció en 4 de 5 consultas editoriales, pero no aparecieron los tres artículos de esta semana en la muestra:
+
+| Consulta | Resultado de Jarmar en la muestra | Otras páginas y qué aportan |
+|---|---|---|
+| examen de la vista para adultos mayores Tijuana | [/tijuana/estudio-de-la-vista/](/tijuana/estudio-de-la-vista/) y portada de Tijuana | Hospital Ángeles y clínicas locales presentan sus servicios de oftalmología. |
+| cada cuánto revisar la vista después de los 60 en Tijuana | [servicio de examen](/tijuana/estudio-de-la-vista/) y [guía de examen en Zona Río](/blog/examen-de-la-vista-zona-rio-tijuana/) | OftaCare usa una guía por edad y condición; la AAO explica tipos de exámenes. |
+| lentes de contacto multifocales vs lentes progresivos presbicia | No | AAO y Mayo Clinic explican las opciones; CooperVision describe diseños multifocales. |
+| cuándo cambiar mis lentes graduados en Tuxtla | [servicio de graduados de Tuxtla](/tuxtla/lentes-graduados/), el servicio nacional y páginas locales | Más Visión explica señales de graduación incorrecta; HGO organiza el recambio por tipo de lente. |
+| se pueden cambiar las micas rayadas sin cambiar el armazón en Tuxtla | [guía de armazones de Tuxtla](/blog/armazones-para-lentes-tuxtla-como-elegir-jarmar-eyewear/) | Otras ópticas responden el cambio de micas como intención específica. |
+
+Consultas de la especialidad:
+- **«dónde adaptar lentes esclerales en México queratocono»**: el dominio no apareció en la muestra, igual que el 14 de diciembre. Vida Visión, Leal y otros proveedores muestran servicios de adaptación. No se deduce que la guía nacional no esté indexada.
+- **«lentes esclerales Tijuana»**: aparecieron la [portada local](/tijuana/) y la [guía del especialista](/blog/especialista-queratocono-tijuana/), no la página de servicio especializada. El registro del 14 no reportó presencia; la comparación es descriptiva porque no se controla un entorno idéntico. Vision Clinic mostró página de servicio y guía de adaptación.
+- **«lentes esclerales Tuxtla»**: [servicio local](/tuxtla/lentes-esclerales/) y [guía de queratocono en Chiapas](/blog/queratocono-chiapas-lentes-esclerales-tuxtla/), entre otros. Primera línea base del registro.
+- **«especialista en queratocono Tijuana»**: [guía del especialista en Tijuana](/blog/especialista-queratocono-tijuana/). También aparecen fichas de especialistas y clínicas de córnea. Primera línea base del registro.
+
+### Qué estuvo bien
+
+- Los tres posts pasaron el validador. Las fuentes incluyen NEI, AAO y CDC; los tres abren con respuesta directa, tienen tabla y tienen 4–5 preguntas frecuentes.
+- El General compara dos formatos en lugar de repetir las guías locales. Tuxtla distingue ajuste, cambio de mica y examen, sin convertir la nota en otro artículo sobre frecuencia de revisión.
+- La publicación del viernes dio a la guía de compra de Tuxtla su primer enlace desde otro artículo. El conteo de publicaciones sin enlaces entrantes de otros posts pasó de 5 a 4 antes de esta revisión. En el grupo de slugs de esclerales/queratocono/ectasia comprobado no quedó ninguno con cero.
+
+### Qué estuvo mal
+
+- El artículo del viernes tenía solo un enlace entrante de otro post al cierre; es nuevo y no hay razón para cambiarlo solo por esa cifra.
+- La guía nacional de adaptación no apareció para la consulta nacional muestreada. Esperar datos antes de reescribir o duplicar ese contenido.
+
+### Qué mejoró de verdad (con evidencia)
+
+El enlazado interno mejoró de forma medible; no hay evidencia de cambio en tráfico, posiciones o citas de IA. No se atribuye la aparición puntual de páginas al formato ni a los cambios de la semana anterior.
+
+### Hipótesis anteriores
+
+- Definiciones directas y FAQ breves → sin datos de citas de IA; revisar el 28 dic. Enlaces y FAQ en esclerales → los enlaces añadidos se conservan, pero aún no hay evidencia sobre rastreo o citas; revisar el 28 dic.
+- Salud visual general vs. intención local/esclerales → sin Search Console, no evaluable.
+- Reducir a 0–2 los posts sin enlaces desde otros artículos → pasó de 5 a 4 por el viernes y a 3 con el enlace de esta revisión. Aún no llega a la meta; verificar el 4 ene.
+- Publicar un General tras cuatro posts de ciudad → #15 cubrió ese turno y enlaza servicios de ambas ciudades. Un caso, no una tendencia; verificar proporción y enlaces el 4 ene.
+
+### Cambios de esta semana
+
+1. Enlacé la mención existente de fotocromáticos en la guía de compra de Tuxtla a la [guía de fotocromáticos](/blog/lentes-fotocromaticos-tuxtla/). **Hipótesis:** el lector puede ampliar una opción ya citada y el artículo mantendrá al menos un enlace entrante desde otro post. **Métrica:** enlaces entrantes a esa página y total de posts sin enlaces desde otros posts (3 tras el cambio). **Revisar:** 2027-01-04.
+
+### Recomendaciones para el equipo
+
+- Conectar el export de Search Console antes de sacar conclusiones de rendimiento. Si se exporta el informe de IA de Google, conservarlo por separado.
+- No reponer instrucciones de retiro en la guía clínica sin validación del equipo. No se hicieron cambios de marcado FAQ ni de páginas de servicio.
+
+---
+
 ## Semana del 2026-12-07 al 2026-12-13 (revisión corrida el lunes 2026-12-14)
 
 > Primera revisión registrada. Las revisiones programadas del 2026-11-29, 2026-12-06 y 2026-12-13 no corrieron (la
