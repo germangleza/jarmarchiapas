@@ -28,6 +28,8 @@ Existen también **lentes rígidos y esclerales**, que se usan en casos específ
 
 Para decidir qué formato probar en tu próxima consulta, compara los [lentes de contacto multifocales y los progresivos](/blog/lentes-de-contacto-multifocales-vs-progresivos/) según las tareas que haces a diario.
 
+Si tu objetivo es cambiar el color de tus ojos, consulta [por qué adaptar los pupilentes aun sin graduación](/blog/lentes-de-contacto-de-color-tijuana/) antes de elegir un modelo.
+
 ## ¿Cuál me conviene: diarios o mensuales?
 
 Depende de cada paciente. Algunas ideas generales:
