@@ -52,6 +52,8 @@ Si aparece [visión borrosa de lejos](/blog/vision-borrosa-de-lejos/) o cualquie
 
 ---
 
+Si estás embarazada o en posparto, las alteraciones visuales nuevas requieren atención médica inmediata. Consulta nuestra guía de [cambios en la vista durante el embarazo](/blog/cambios-en-la-vista-durante-el-embarazo/) para distinguir esa atención de una revisión de rutina.
+
 ## Personas que ya usan lentes o lentes de contacto
 
 Usar corrección visual no elimina la necesidad de revisiones periódicas — al contrario, las hace más importantes. La graduación puede cambiar, la adaptación a los lentes puede volverse subóptima, y la salud ocular requiere vigilancia continua.

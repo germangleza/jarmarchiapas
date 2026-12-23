@@ -19,7 +19,7 @@ Tijuana. Si un tema nuevo ya existe para la otra ciudad, no se agrega aquí.
 - [x] Cada cuánto cambiar tus lentes graduados en Tuxtla (micas rayadas, graduación vieja)
 - [ ] Óptica en Plaza Crystal, Tuxtla (enlazar `/tuxtla/plaza-crystal/`; solo datos verificables del sitio)
 - [ ] Óptica en Col. Arboledas / Plaza Cedros, Tuxtla (enlazar `/tuxtla/arboledas/`; solo datos verificables del sitio)
-- [ ] Embarazo y cambios en la vista: cuándo revisarte en Tuxtla
+- [x] Embarazo y cambios en la vista (publicado como General: /blog/cambios-en-la-vista-durante-el-embarazo/)
 - [ ] Jarmar en tu Empresa en Chiapas: exámenes visuales para colaboradores (enlazar `/optica-movil/`)
 
 ## Tijuana (Zona Río)
