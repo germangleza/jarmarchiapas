@@ -27,6 +27,7 @@ Fotos de los últimos 3 posts: `jarmar-eyewear-coleccion.jpg`, `optica-jarmar-ti
 | 15 | 2026-12-16 | General | /blog/lentes-de-contacto-multifocales-vs-progresivos/ | lentes de contacto multifocales vs progresivos | contactos multifocales para presbicia, anteojos progresivos, vista cansada | opt-jorge-aranda-tello-jarmar.jpeg |
 | 16 | 2026-12-18 | Chiapas | /blog/cuando-cambiar-lentes-graduados-tuxtla/ | cuándo cambiar tus lentes graduados | micas rayadas, cambiar graduación, conservar armazón | sucursal-jarmar-arboledas.jpg |
 | 17 | 2026-12-21 | Tijuana | /blog/lentes-de-contacto-de-color-tijuana/ | lentes de contacto de color | pupilentes de color, lentes de color sin graduación, adaptación de pupilentes en Zona Río | optica-jarmar-tijuana-zona-rio.jpg |
+| 18 | 2026-12-23 | General | /blog/cambios-en-la-vista-durante-el-embarazo/ | cambios en la vista durante el embarazo | visión borrosa embarazo, revisión de graduación, cuidados visuales posparto | consulta-visual-jarmar.jpg |
 
 Nota (#4): tocaba Tijuana, pero el tema del backlog "cuidar y limpiar lentes de contacto blandos" aplica igual en las dos ciudades, así que se publicó como **General** (enlaza a ambas). El siguiente post de ciudad sigue siendo de **Tijuana**.
 
@@ -55,3 +56,5 @@ Nota (#15): General después de cinco posts de ciudad; la alternancia local se r
 Nota (#16): Chiapas tras el General #15; siguiente ciudad: Tijuana.
 
 Nota (#17): Tijuana tras Chiapas #16. Guía de decisión antes de comprar pupilentes, no otra guía general de adaptación. Siguiente ciudad: Chiapas.
+
+Nota (#18): tocaba Chiapas. Se saltaron temas de Plaza Crystal y Arboledas porque ya tienen landings propias y la guía de compra local enlaza a ambas. El tema siguiente del backlog (embarazo) aplica igual en ambas ciudades: un único General con prioridad de atención médica y enlaces a los servicios de ambas ciudades. El próximo turno de ciudad sigue siendo Chiapas.
