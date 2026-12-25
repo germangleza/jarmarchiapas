@@ -20,7 +20,7 @@ Tijuana. Si un tema nuevo ya existe para la otra ciudad, no se agrega aquí.
 - [ ] Óptica en Plaza Crystal, Tuxtla (enlazar `/tuxtla/plaza-crystal/`; solo datos verificables del sitio)
 - [ ] Óptica en Col. Arboledas / Plaza Cedros, Tuxtla (enlazar `/tuxtla/arboledas/`; solo datos verificables del sitio)
 - [x] Embarazo y cambios en la vista (publicado como General: /blog/cambios-en-la-vista-durante-el-embarazo/)
-- [ ] Jarmar en tu Empresa en Chiapas: exámenes visuales para colaboradores (enlazar `/optica-movil/`)
+- [x] Jarmar en tu Empresa en Chiapas: guía de planeación de jornadas para RH (/blog/jornadas-de-salud-visual-para-empresas-tuxtla/)
 
 ## Tijuana (Zona Río)
 

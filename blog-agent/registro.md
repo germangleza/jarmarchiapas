@@ -28,6 +28,7 @@ Fotos de los últimos 3 posts: `jarmar-eyewear-coleccion.jpg`, `optica-jarmar-ti
 | 16 | 2026-12-18 | Chiapas | /blog/cuando-cambiar-lentes-graduados-tuxtla/ | cuándo cambiar tus lentes graduados | micas rayadas, cambiar graduación, conservar armazón | sucursal-jarmar-arboledas.jpg |
 | 17 | 2026-12-21 | Tijuana | /blog/lentes-de-contacto-de-color-tijuana/ | lentes de contacto de color | pupilentes de color, lentes de color sin graduación, adaptación de pupilentes en Zona Río | optica-jarmar-tijuana-zona-rio.jpg |
 | 18 | 2026-12-23 | General | /blog/cambios-en-la-vista-durante-el-embarazo/ | cambios en la vista durante el embarazo | visión borrosa embarazo, revisión de graduación, cuidados visuales posparto | consulta-visual-jarmar.jpg |
+| 19 | 2026-12-25 | Chiapas | /blog/jornadas-de-salud-visual-para-empresas-tuxtla/ | jornadas de salud visual para empresas en Tuxtla | brigada visual empresas, óptica móvil Chiapas, agenda por turnos | opt-hector-pineda-jarmar.jpeg |
 
 Nota (#4): tocaba Tijuana, pero el tema del backlog "cuidar y limpiar lentes de contacto blandos" aplica igual en las dos ciudades, así que se publicó como **General** (enlaza a ambas). El siguiente post de ciudad sigue siendo de **Tijuana**.
 
@@ -58,3 +59,5 @@ Nota (#16): Chiapas tras el General #15; siguiente ciudad: Tijuana.
 Nota (#17): Tijuana tras Chiapas #16. Guía de decisión antes de comprar pupilentes, no otra guía general de adaptación. Siguiente ciudad: Chiapas.
 
 Nota (#18): tocaba Chiapas. Se saltaron temas de Plaza Crystal y Arboledas porque ya tienen landings propias y la guía de compra local enlaza a ambas. El tema siguiente del backlog (embarazo) aplica igual en ambas ciudades: un único General con prioridad de atención médica y enlaces a los servicios de ambas ciudades. El próximo turno de ciudad sigue siendo Chiapas.
+
+Nota (#19): Chiapas tras el General #18. Se omiten las dos sucursales por solapamiento con sus landings; tema B2B del backlog, con guía de planeación RH (agenda, espacio, modalidad y seguimiento), no réplica de /optica-movil/. No duplicar este enfoque genérico para Tijuana sin un problema local distinto y cobertura verificable. Siguiente ciudad: Tijuana.

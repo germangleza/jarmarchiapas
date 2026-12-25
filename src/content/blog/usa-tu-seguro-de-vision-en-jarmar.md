@@ -50,7 +50,7 @@ Y aplica para nuestros servicios: [estudio de la vista](/estudio-de-la-vista/), 
 Tu identificación y tu póliza, credencial del seguro o carta de beneficios. Si no la tienes a la mano, con el nombre de tu aseguradora y tu número de póliza normalmente basta para empezar.
 
 **¿Mi empresa contrató el seguro, aplica igual?**
-Sí. Los planes colectivos empresariales suelen incluir beneficio de visión — pregunta en recursos humanos. Y si tu empresa quiere ir más allá, conoce [Jarmar en tu Empresa](/optica-movil/), nuestra óptica móvil que lleva los estudios visuales directamente a tus instalaciones.
+Sí. Los planes colectivos empresariales suelen incluir beneficio de visión — pregunta en recursos humanos. Y si tu empresa quiere ir más allá, conoce [Jarmar en tu Empresa](/optica-movil/), nuestra óptica móvil que lleva los estudios visuales directamente a tus instalaciones. Si coordinas beneficios laborales en Chiapas, consulta [cómo planear una jornada de salud visual para empresas en Tuxtla](/blog/jornadas-de-salud-visual-para-empresas-tuxtla/).
 
 **¿Y si mi póliza no cubre visión?**
 No te preocupes: de todas formas contamos con promociones y facilidades de pago para que cuidar tu vista no se posponga.
