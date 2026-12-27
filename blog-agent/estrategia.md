@@ -137,6 +137,32 @@ Cada domingo, una tarea aparte ejecuta `blog-agent/revision-semanal.md`. Revisa 
 `blog-agent/registro-semanal.md`; puede cambiar estas reglas. **Antes de escribir un post, lee la sección
 "Cambios de esta semana" de la entrada más reciente del registro** y aplícala.
 
+### Panel de visibilidad local: Google e IA (cada domingo)
+
+**Instrucción de Germán, 2026-12-27.** Además de las 5 consultas editoriales del Paso 4 de
+`revision-semanal.md`, ejecuta cada semana estas **6 consultas fijas sin mencionar Jarmar ni usar comillas**:
+
+| Tijuana | Tuxtla |
+|---|---|
+| lentes esclerales en Tijuana | lentes esclerales en Tuxtla |
+| especialista en queratocono en Tijuana | especialista en queratocono en Tuxtla |
+| examen de la vista en Tijuana | examen de la vista en Tuxtla |
+
+- Ejecuta las seis consultas en Google y las mismas seis en una IA de búsqueda/respuestas (6 por canal, 12
+  intentos como mínimo; 3 por ciudad y canal). Si puedes consultar varias IA, registra cada motor por separado.
+- En Google, distingue resultados orgánicos, anuncios, mapas y respuestas de IA de Google. En IA, usa una
+  respuesta real del motor, en una sesión independiente sin contexto previo de Jarmar cuando sea posible;
+  distingue mención sin enlace de cita con enlace. No uses una respuesta generada por el propio agente como
+  evidencia de visibilidad externa. Si Google no es accesible, etiqueta el equivalente de búsqueda web como
+  proxy, no como Google. Si no puedes verificar una respuesta de IA, registra «no verificable», no «no aparece».
+- Guarda en `registro-semanal.md` la fecha, motor/modo, consulta literal, ciudad, si aparece Jarmar, URL o cita
+  comprobable y tipo de resultado. Anota posición solo cuando se observe directamente bajo condiciones comparables.
+  Resume por separado Google y cada IA, Tijuana y Tuxtla: p. ej., 2/3 consultas verificadas con aparición.
+  Indica cuántas no pudieron verificarse; no las cuentes como ausencias ni confundas intentos con resultados.
+- Repite las mismas frases y condiciones cada semana; el primer panel es una nueva línea base. Compara solo
+  búsquedas equivalentes y no deduzcas indexación, impresiones, tráfico ni citas de IA a partir de búsqueda web.
+  El panel complementa, no sustituye, la auditoría editorial ni los datos de Search Console.
+
 ## Verificación del deploy
 
 Después del merge, el workflow **"Verificar deploy"** espera a que Vercel publique y comprueba que el post nuevo
