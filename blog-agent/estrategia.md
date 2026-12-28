@@ -62,7 +62,10 @@ Servicios válidos (lista en `src/lib/servicios.ts`): `estudio-de-la-vista`, `ex
 - "Ópticas Jarmar" y la ciudad en las primeras 100 palabras.
 - Sección local con los datos reales de la sucursal (abajo).
 - `## Preguntas frecuentes` con 3–5 preguntas `###` (el layout genera el `FAQPage` JSON-LD con el mismo texto).
-- Cierre con CTA de WhatsApp de la ciudad (con `?text=` prellenado) + enlace a la página de servicio.
+- Cierre con CTA de WhatsApp de la ciudad (con `?text=` prellenado) + enlace a la página de servicio. Antes del CTA y la firma,
+  abre un H2 de cierre (por ejemplo, `## Agenda tu valoración`), separado de `## Preguntas frecuentes`.
+  Así el último FAQPage no incorpora el CTA o la firma como parte de su respuesta. Comprueba el último
+  answer generado en el HTML del post durante la validación.
 - **Firma final (todos los posts):**
   `*Contenido elaborado y revisado por el equipo de Ópticas Jarmar. Clínica Óptica Boutique desde 1966.*`
   El autor es siempre **"Equipo Ópticas Jarmar"**. No firmes con nombres de optometristas.

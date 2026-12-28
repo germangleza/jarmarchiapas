@@ -5,6 +5,81 @@ Las hipótesis se arrastran hasta confirmarse o descartarse.
 
 ---
 
+## Semana del 2026-12-21 al 2026-12-27
+
+**Publicado:** 3 de 3 (Tijuana 1 · General 1 · Tuxtla 1); 19 de 19 desde la activación. #17 [pupilentes en Tijuana](/blog/lentes-de-contacto-de-color-tijuana/), #18 [visión durante el embarazo](/blog/cambios-en-la-vista-durante-el-embarazo/), #19 [jornadas para RH en Tuxtla](/blog/jornadas-de-salud-visual-para-empresas-tuxtla/). No faltaron días. Se omitieron los temas de sucursales por solapamiento con sus landings; embarazo se publicó como General. Deploys «Verificar deploy» success para los SHA c007ab2, 302d800, 812be2e (runs 50901012220, 51448847182, 51850275723); los tres artículos respondieron HTTP 200.
+
+**Datos de Search Console:** Sin datos de Search Console; sheetId sigue null. No se pueden medir impresiones, clics, CTR, posición media, AI Overviews o AI Mode en el conjunto de usuarios.
+
+### Auditoría GEO editorial (resultados web, proxy; 27 dic)
+
+Muestra del dominio 2/5; en ambas consultas aparece el artículo nuevo de pupilentes. No son posiciones de Google ni citas de IA.
+
+| Consulta | Jarmar | Otras páginas y aportación |
+|---|---|---|
+| lentes de contacto de color sin graduación Tijuana | [artículo #17](/blog/lentes-de-contacto-de-color-tijuana/) | Alcon y tiendas muestran opciones concretas; AAO y CDC explican seguridad. |
+| dónde adaptar pupilentes de color en Tijuana | [artículo #17](/blog/lentes-de-contacto-de-color-tijuana/) | Directorios y tiendas locales muestran ubicación/contacto. |
+| cambios en la vista durante el embarazo | No en muestra | AAO, Institut Català de Retina y sitios de salud explican cambios y riesgos. |
+| cuándo revisar la graduación después del embarazo | No en muestra | Ópticas y clínicas explican síntomas y factores hormonales; fuentes oficiales sobre atención materna. |
+| jornadas de salud visual para empresas en Tuxtla | No en muestra | Gaffas y otros proveedores presentan servicio empresarial; IMO describe jornadas. |
+
+Consultas de especialidad, mismas frases del registro anterior, proxy web:
+- dónde adaptar lentes esclerales en México queratocono: no apareció el dominio; persiste el reto nacional (proveedores especializados).
+- lentes esclerales Tijuana: portada de Tijuana y [guía del especialista](/blog/especialista-queratocono-tijuana/), también portada nacional; mismo patrón de las páginas principales del 20 dic.
+- lentes esclerales Tuxtla: [servicio local](/tuxtla/lentes-esclerales/) y [guía Chiapas](/blog/queratocono-chiapas-lentes-esclerales-tuxtla/), entre otros.
+- especialista en queratocono Tijuana: [guía del especialista](/blog/especialista-queratocono-tijuana/); también clínicas y directorios.
+No se infiere indexación, causalidad de los refrescos ni posiciones comparables.
+
+### Panel fijo de visibilidad local (línea base 27 dic)
+
+Google directo, primera página de «Todo», navegador cloud sin inicio de sesión, hl=es, gl=mx, pws=0; ubicación de ciudad mostrada cuando disponible, no se simuló GPS. IA: consultas independientes mediante **Google Modo IA** (udm=50), sin marca ni contexto conversacional anterior, no ChatGPT ni Perplexity. Se observaron 6 respuestas reales. El panel no representa a todos los usuarios. Separa orgánicos de Maps, anuncios y AI Overviews; las citas listadas son títulos de fuente observados, con destino de servicio identificado por título/ruta en el sitio; no se cuentan como visitas.
+
+| Consulta literal | Google orgánico, primera página | Maps visible | Modo IA (mención/cita) |
+|---|---|---|---|
+| lentes esclerales en Tijuana | Sí, [servicio local](/tijuana/lentes-esclerales/), primer orgánico visible; [contacto](/tijuana/lentes-de-contacto/) también | No en los 3 mostrados | Sí, mención y enlace «Lentes Esclerales Tijuana de Ópticas Jarmar» / [servicio local](/tijuana/lentes-esclerales/); Zona Río |
+| lentes esclerales en Tuxtla | Sí, [servicio local](/tuxtla/lentes-esclerales/), primer orgánico visible; [guía de Chiapas](/blog/queratocono-chiapas-lentes-esclerales-tuxtla/) y servicio nacional | Sí, Cedros/Arboledas | Sí como fuente enlazada «Lentes Esclerales &#124; Ópticas Jarmar · Clínica Óptica Boutique», [servicio nacional](/lentes-esclerales/); no mención de marca en respuesta observada |
+| especialista en queratocono en Tijuana | Sí, [guía del especialista](/blog/especialista-queratocono-tijuana/) | No se mostró panel local | No se observó mención ni fuente |
+| especialista en queratocono en Tuxtla | Sí, [guía Chiapas](/blog/queratocono-chiapas-lentes-esclerales-tuxtla/) y [servicio local](/tuxtla/queratocono/) | No en los 3 mostrados | No se observó mención ni fuente |
+| examen de la vista en Tijuana | Sí, [guía de examen](/blog/donde-hacer-examen-de-la-vista-en-tijuana/) | No se mostró panel local | No se observó mención ni fuente; predominan clínicas oftalmológicas |
+| examen de la vista en Tuxtla | No en orgánicos de primera página | No se mostró panel local | Sí, recomendación explícita y fuente «Estudio de la Vista en Tuxtla Gutiérrez &#124; Ópticas Jarmar Chiapas», [servicio local](/tuxtla/estudio-de-la-vista/) |
+
+Resumen verificable: Google orgánico Tijuana **3/3**, Tuxtla **2/3**; Google Modo IA Tijuana **1/3**, Tuxtla **2/3** (incluye una fuente sin mención explícita; mención de marca Tijuana 1/3, Tuxtla 1/3). En mapas, una aparición (Cedros en esclerales Tuxtla) en el bloque visible; no es un grid de Maps. No se observó anuncio de Jarmar en la muestra. AI Overviews adicional: se observó enlace y recomendación de Jarmar en esclerales Tijuana; no se auditó sistemáticamente esa superficie, no sumar al Modo IA. En búsquedas siguientes separar también cualquier otro motor IA. Las seis frases con «en» son nuevas, no comparar contra las variantes anteriores. Repetir el panel con las mismas condiciones el 2027-01-03.
+
+### Qué estuvo bien
+
+- 79 artículos totales (Tuxtla 26, Tijuana 27, General 26). Los 3 de esta semana tienen 990–1,193 palabras, 6–7 H2, 4 FAQ cada uno, tabla y 4–6 fuentes; check-blog cumple. Se conserva la alternancia. Cada uno tiene un enlace entrante de otro post; los 3 sin enlaces entrantes siguen siendo miopía infantil Tijuana, armazones Tuxtla e historia de 60 años.
+- Diferenciación de intenciones: adaptación segura antes de comprar pupilentes, atención médica prioritaria en cambios visuales del embarazo, y planeación de visitas B2B para RH. Fuentes de AAO, FDA, CDC e IMSS/OIT; no duplicar páginas locales.
+
+### Qué estuvo mal
+
+- En los tres posts, extraerFaq (src/lib/blog-seo.ts) incluye el cierre y firma en la última respuesta porque no hay otro H2 después de las FAQ. Es patrón repetido de escritura, no evidencia de ranking.
+- La guía de cuidado escleral seguía sin updatedDate aunque su corrección de seguridad #42 es del 17 dic. Sigue pendiente la estructura de FAQ antigua de esa guía; no cambiar instrucciones clínicas ni consumir cupo solo en marcado.
+- No aparece Jarmar en Modo IA en las dos búsquedas de especialista en queratocono; para examen Tuxtla sí aparece en IA pero no en orgánicos de Todo. Son oportunidades para observar, no causas confirmadas ni justificación de duplicados.
+
+### Qué mejoró de verdad (con evidencia)
+
+Dos apariciones del post de pupilentes en búsqueda web; esta es su primera muestra. Primer panel directo Google/Modo IA aporta línea base positiva para esclerales, no una mejora demostrada ni datos de tráfico. Los enlaces entrantes de los tres posts se conservan, sin descenso de huérfanos esta semana.
+
+### Hipótesis anteriores
+
+- Definición y FAQ breve → dos apariciones de artículo nuevo en proxy, no citas verificadas de estos tres posts; revisar 2027-01-10 con consultas comparables.
+- Refrescos del clúster escleral → se conservan enlaces y ausencia de huérfanos de esclerales/queratocono; proxy de las cuatro consultas conserva el patrón del 20 dic. Aún no demuestra rastreo ni efecto causal. Reevaluar el 2027-01-10 con panel y Search Console si existe.
+- Salud visual general vs. local/esclerales → sin Search Console, no evaluable.
+- Reducir huérfanos 0–2: 3, igual que 20 dic; comprobar 2027-01-04. General: #18 conserva enlaces a ambas ciudades, verificar proporción 2027-01-04.
+
+### Cambios de esta semana
+
+1. Regla en estrategia.md: separar el cierre del bloque FAQ con H2 y comprobar el último answer JSON-LD. **Hipótesis:** tras aplicar la regla, las respuestas generadas no incorporan CTA ni firma. **Métrica:** 0/3 de las últimas FAQ con CTA/firma en los próximos tres posts; revisar 2027-01-03. No es un cambio al código ni lote de marcado.
+2. Fecha de actualización de la guía de cuidado escleral: updatedDate 2026-12-17, fecha real de la corrección #42, conservando pubDate, slug y todo el texto. **Hipótesis:** byline, dateModified y lastmod reflejarán el día de la corrección. **Métrica:** fecha 17 dic en las tres superficies tras deploy; revisar 2027-01-03. Es precisión del dato, no mejora de SEO.
+
+### Recomendaciones para el equipo
+
+- Conectar Search Console; repetir el panel fijo y evaluar oportunidades sobre las URLs ya existentes, sin abrir otra guía nacional de esclerales.
+- Revisar consistencia de ficha local de Plaza Crystal con su landing propia: la ficha pública muestra 961 615 0320, mientras la web muestra 961 185 5475 como teléfono y WhatsApp. Confirmar cuál es preferido para voz y si los dos siguen operativos. La ficha remite al hub /tuxtla y aún muestra «Wave Phones» en la ubicación; recomendar landing de la sucursal y validación del contenedor. No se editaron fichas ni páginas de servicio, ni se infiere pérdida de llamadas o ranking.
+- Para la guía B2B, medir consultas de empresas realmente recibidas y jornadas agendadas de forma agregada; clic WhatsApp no equivale a cita ni demuestra canal orgánico.
+
+---
+
 ## Semana del 2026-12-14 al 2026-12-20
 
 **Publicado:** 3 de 3 (Tijuana 1 · General 1 · Tuxtla 1). #14 [examen visual después de los 60](/blog/salud-visual-despues-de-los-60-tijuana/), #15 [contactos multifocales vs. progresivos](/blog/lentes-de-contacto-multifocales-vs-progresivos/), #16 [cuándo cambiar lentes graduados](/blog/cuando-cambiar-lentes-graduados-tuxtla/). Sin huecos ni saltos anotados. «Verificar deploy» aprobó en los PR #39, #41 y #43. El [PR #42](https://github.com/germangleza/jarmarchiapas/pull/42) fue una corrección de seguridad de la guía de cuidado de esclerales, con despliegue verificado: no cuenta como post nuevo ni como mejora SEO. No incorpora instrucciones nuevas de retiro.
