@@ -2,6 +2,7 @@
 title: "Cómo poner, quitar y limpiar tus lentes esclerales"
 description: "Guía para colocar y limpiar tus lentes esclerales, evitar burbujas y saber cuándo consultar a tu especialista sobre el retiro o ante molestias."
 pubDate: 2026-07-18
+updatedDate: 2026-12-17T22:16:40Z
 author: "Ópticas Jarmar"
 tags: ["cómo poner lentes esclerales", "cómo quitar lentes esclerales", "limpieza de lentes esclerales", "cuidado de lentes esclerales", "solución para lentes esclerales", "lentes esclerales empañados", "cuántas horas usar lentes esclerales"]
 draft: false
