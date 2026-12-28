@@ -32,7 +32,7 @@ El **antirreflejante** es un tratamiento que reduce los reflejos en la superfici
 
 ## ¿Qué tomar en cuenta antes de decidir?
 
-1. **Tu receta actual.** Si tu vista cambió, primero conviene un [estudio de la vista en Tijuana](/tijuana/estudio-de-la-vista/).
+1. **Tu receta actual.** Si tu examen fue en Estados Unidos, nuestra [guía para leer tu receta de lentes en inglés](/blog/como-leer-receta-de-lentes-tijuana/) explica los campos que debes llevar completos a consulta. Si tu vista cambió, primero conviene un [estudio de la vista en Tijuana](/tijuana/estudio-de-la-vista/).
 2. **Tu rutina:** oficina, pantallas, manejo, deporte o niños en casa.
 3. **El armazón.** Algunos armazones se llevan mejor con micas delgadas.
 4. **Tu comodidad.** Si algo no se siente bien con tus lentes actuales, coméntalo en consulta.
