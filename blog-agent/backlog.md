@@ -32,7 +32,7 @@ Tijuana. Si un tema nuevo ya existe para la otra ciudad, no se agrega aquí.
 - [x] Daltonismo: cómo se detecta y qué opciones hay (ángulo Tijuana)
 - [x] Salud visual después de los 60 en Tijuana: qué revisar cada año
 - [x] Lentes de contacto de color: riesgos de comprarlos sin adaptación (ángulo Tijuana)
-- [ ] Cómo leer tu receta de lentes (esfera, cilindro, eje, adición) — ángulo Tijuana / pacientes de EE.UU.
+- [x] Cómo leer tu receta de lentes (esfera, cilindro, eje, adición) — ángulo Tijuana / pacientes de EE.UU. (/blog/como-leer-receta-de-lentes-tijuana/)
 - [ ] Jarmar en tu Empresa en Tijuana: óptica móvil para maquiladoras y oficinas (solo si hay datos verificables)
 
 ## General / nacional (enlaza a ambas ciudades)
