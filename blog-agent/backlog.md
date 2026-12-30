@@ -22,6 +22,8 @@ Tijuana. Si un tema nuevo ya existe para la otra ciudad, no se agrega aquí.
 - [x] Embarazo y cambios en la vista (publicado como General: /blog/cambios-en-la-vista-durante-el-embarazo/)
 - [x] Jarmar en tu Empresa en Chiapas: guía de planeación de jornadas para RH (/blog/jornadas-de-salud-visual-para-empresas-tuxtla/)
 
+- [x] Lentes graduados para motociclistas en Tuxtla: casco, micas y trayectos de día/noche (/blog/lentes-para-motociclistas-tuxtla/)
+
 ## Tijuana (Zona Río)
 
 - [x] Nadar o ir a la playa con lentes de contacto (Rosarito): riesgos y alternativas
