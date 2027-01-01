@@ -31,6 +31,7 @@ Fotos de los últimos 3 posts: `jarmar-eyewear-coleccion.jpg`, `optica-jarmar-ti
 | 19 | 2026-12-25 | Chiapas | /blog/jornadas-de-salud-visual-para-empresas-tuxtla/ | jornadas de salud visual para empresas en Tuxtla | brigada visual empresas, óptica móvil Chiapas, agenda por turnos | opt-hector-pineda-jarmar.jpeg |
 | 20 | 2026-12-28 | Tijuana | /blog/como-leer-receta-de-lentes-tijuana/ | cómo leer tu receta de lentes | receta de lentes en inglés, esfera cilindro eje, receta de anteojos de EE.UU. | examen-vista-jarmar-tijuana.jpg |
 | 21 | 2026-12-30 | Chiapas | /blog/lentes-para-motociclistas-tuxtla/ | lentes graduados para motociclistas en Tuxtla | lentes para manejar moto, lentes graduados con casco, protección ocular motociclistas | sucursal-jarmar-arboledas.jpg |
+| 22 | 2027-01-01 | Tijuana | /blog/examen-vista-licencia-california-tijuana/ | examen de la vista antes del DMV | examen visual DMV California, graduación antes de renovar licencia, licencia de manejar California | optica-jarmar-tijuana-zona-rio.jpg |
 
 Nota (#4): tocaba Tijuana, pero el tema del backlog "cuidar y limpiar lentes de contacto blandos" aplica igual en las dos ciudades, así que se publicó como **General** (enlaza a ambas). El siguiente post de ciudad sigue siendo de **Tijuana**.
 
@@ -67,3 +68,5 @@ Nota (#19): Chiapas tras el General #18. Se omiten las dos sucursales por solapa
 Nota (#20): Tijuana tras Chiapas #19. Tema pendiente del backlog; intención específica transfronteriza (leer receta en inglés, qué llevar, confirmación y entrega), sin duplicar la guía de materiales ni la de examen. Próximo turno de ciudad: Chiapas.
 
 Nota (#21): turno Chiapas; se mantiene pendiente el backlog de sucursales por solapamiento con landings. Nuevo ángulo local: uso cotidiano de motocicleta, casco y visor, reglamento municipal publicado en 2024 y revisión de graduación. No duplica guías deportivas o de conducción nocturna. Siguiente turno: Tijuana.
+
+Nota (#22): Tijuana después de Chiapas #21. B2B Tijuana sigue pendiente por falta de datos propios verificables para diferenciarlo de #19; nuevo ángulo transfronterizo específico, revisión de graduación antes del DMV, requisitos oficiales y límites del servicio. No ofrece certificación DL 62 ni duplica la guía de receta estadounidense. Cuatro posts de ciudad desde General #18; siguiente turno General.

@@ -37,6 +37,8 @@ Tijuana. Si un tema nuevo ya existe para la otra ciudad, no se agrega aquí.
 - [x] Cómo leer tu receta de lentes (esfera, cilindro, eje, adición) — ángulo Tijuana / pacientes de EE.UU. (/blog/como-leer-receta-de-lentes-tijuana/)
 - [ ] Jarmar en tu Empresa en Tijuana: óptica móvil para maquiladoras y oficinas (solo si hay datos verificables)
 
+- [x] Revisión de la vista en Tijuana antes de solicitar o renovar licencia de California (DMV, sin ofrecer certificación) (/blog/examen-vista-licencia-california-tijuana/)
+
 ## General / nacional (enlaza a ambas ciudades)
 
 - [x] Hipermetropía: qué es, síntomas en niños y adultos, y opciones de lentes

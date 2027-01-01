@@ -57,6 +57,8 @@ Como regla general, una revisión **cada año** es la recomendación para la may
 
 ¿Es para tu hijo? El examen infantil tiene sus propias pruebas y su propia lógica — te lo contamos en [¿Tu hijo no ve bien el pizarrón?](/blog/examen-visual-ninos-zona-rio-tijuana/) y en la página de [examen de la vista para niños en Tijuana](/tijuana/examen-ninos).
 
+Si tienes una cita para solicitar o renovar tu licencia de California, consulta nuestra [guía para revisar la vista antes del DMV](/blog/examen-vista-licencia-california-tijuana/). Una consulta óptica no sustituye los requisitos administrativos.
+
 ## Agenda tu examen en Zona Río
 
 La forma más rápida es por WhatsApp — te confirmamos horario en el momento:
